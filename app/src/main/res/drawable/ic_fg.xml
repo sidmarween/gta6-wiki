@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Sonne -->
+    <path android:fillColor="#FF9A3C" android:pathData="M54,28 A22,22 0 1,1 53.99,28 Z" />
+    <path android:fillColor="#FF3FA4" android:pathData="M32,52 L76,52 A22,22 0 0,1 54,72 A22,22 0 0,1 32,52 Z" />
+    <!-- Streifen -->
+    <path android:fillColor="#2A0F3D" android:pathData="M30,54 h48 v2.5 h-48 Z M30,60 h48 v3 h-48 Z M30,66.5 h48 v3.5 h-48 Z" />
+    <!-- Wasserlinie -->
+    <path android:fillColor="#3FE0D0" android:pathData="M24,76 h60 v2.5 h-60 Z" />
+    <!-- Palme: Stamm -->
+    <path android:fillColor="#12061E" android:pathData="M66,77 C66,64 63,52 58,41 L60.5,40 C66,51 69,64 69.5,77 Z" />
+    <!-- Palme: Blätter -->
+    <path android:fillColor="#12061E" android:pathData="M59,40 C52,34 44,34 38,39 C45,37 52,38 59,41 Z" />
+    <path android:fillColor="#12061E" android:pathData="M59,40 C55,31 49,27 42,28 C49,31 54,35 58.5,41 Z" />
+    <path android:fillColor="#12061E" android:pathData="M60,40 C63,31 70,27 77,29 C70,31 65,35 61,41 Z" />
+    <path android:fillColor="#12061E" android:pathData="M60,40 C67,35 76,36 81,42 C74,39 67,39 61,41.5 Z" />
+    <path android:fillColor="#12061E" android:pathData="M59.5,40 C60,33 58,27 54,24 C57,29 58,34 58.5,40.5 Z" />
+</vector>

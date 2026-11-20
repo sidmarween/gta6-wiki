@@ -1,0 +1,5663 @@
+{
+ "version": 1,
+ "updated": "20.11.2026",
+ "categories": [
+  {
+   "id": "start",
+   "title": "Einstieg & Tipps",
+   "icon": "🌴",
+   "description": "Das Wichtigste für die ersten Stunden in Leonida"
+  },
+  {
+   "id": "figuren",
+   "title": "Charaktere",
+   "icon": "👥",
+   "description": "Hauptfiguren, Kontakte und Nebenfiguren"
+  },
+  {
+   "id": "regionen",
+   "title": "Regionen & Karte",
+   "icon": "🗺️",
+   "description": "Die Gegenden von Leonida und was es dort gibt"
+  },
+  {
+   "id": "story",
+   "title": "Story-Missionen",
+   "icon": "🎬",
+   "description": "Hauptmissionen in Spielreihenfolge. Titel sind verdeckt, bis du sie erledigt hast – die nächste offene Mission ist immer sichtbar. Liste bis Mission 92, spätere Missionen kommen per Online-Update."
+  },
+  {
+   "id": "freaks",
+   "title": "Strangers & Freaks",
+   "icon": "🤪",
+   "description": "Nebenmissionen der schrägen Typen in Leonida (35 Stück)"
+  },
+  {
+   "id": "fundorte",
+   "title": "Fundorte",
+   "icon": "📍",
+   "description": "Konkrete Orte: Meditationsplätze und andere bekannte Fundstellen"
+  },
+  {
+   "id": "sammeln",
+   "title": "Sammelobjekte",
+   "icon": "💎",
+   "description": "Alle Sammel-Kategorien mit Zähler – tippe + wenn du etwas gefunden hast"
+  },
+  {
+   "id": "aktiv",
+   "title": "Aktivitäten & Raubzüge",
+   "icon": "🎯",
+   "description": "Rennen, Sport, Stunts, Banken, Überfälle und mehr – mit Zähler"
+  },
+  {
+   "id": "cheats",
+   "title": "Cheats",
+   "icon": "🎮",
+   "description": "Alle 61 Cheats mit Code und Freischalt-Bedingung"
+  },
+  {
+   "id": "trophaen",
+   "title": "Trophäen",
+   "icon": "🏆",
+   "description": "55 Trophäen/Erfolge. Story-Trophäen sind als Spoiler verdeckt."
+  },
+  {
+   "id": "hundert",
+   "title": "100 %-Checkliste",
+   "icon": "✅",
+   "description": "Die 35 Anforderungen für 100 % (Trophäe „A Long Road“). Zähler = benötigte Anzahl."
+  },
+  {
+   "id": "ultimate",
+   "title": "Ultimate Edition",
+   "icon": "⭐",
+   "description": "Boni der Ultimate Edition und Vorbesteller-Inhalte"
+  }
+ ],
+ "entries": [
+  {
+   "id": "s_facts",
+   "cat": "start",
+   "title": "Eckdaten zum Spiel",
+   "subtitle": "Release 19.11.2026 · PS5 & Xbox Series X|S",
+   "text": "• Erschienen am 19. November 2026 für PS5 und Xbox Series X|S (Freischaltung jeweils um Mitternacht Ortszeit). Ein PC-Termin ist noch nicht angekündigt.\n• Spielwelt: der Bundesstaat Leonida (angelehnt an Florida) mit Vice City als Metropole – die größte Karte, die Rockstar je gebaut hat.\n• Zwei spielbare Hauptfiguren: Jason Duval und Lucia Caminos.\n• Story: 5 Kapitel, etwa 60–80 Stunden. 100 %-Checkliste ca. 200 Stunden, wirklich alles über 300 Stunden.\n• Keine Goldmedaillen in Missionen und keine Missions-Wiederholung. Gold gibt es nur bei Schießstand- und Renn-Challenges.\n• Für die 100 %-Checkliste ist nichts verpassbar – alles geht auch nach der Story im Freien Spiel.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "id": "s_save",
+   "cat": "start",
+   "title": "Speichern",
+   "subtitle": "Manuell sichern – es gibt keine Missions-Wiederholung",
+   "text": "• Pause → Spiel → Speichern. Das geht überall außerhalb von Missionen, du brauchst kein Safehouse.\n• Es gibt mehrere Speicherplätze. Nutze den Autosave nur als Absturz-Schutz und lege vor wichtigen Missionen eigene Spielstände an.\n• Jedes Kapitel hat ein eigenes Safehouse; ist ein Kapitel vorbei, kommst du nicht mehr zurück.\n• Cheats sperren das Speichern und Trophäen für die laufende Sitzung – vorher speichern!",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "id": "s_switch",
+   "cat": "start",
+   "title": "Zwischen Jason und Lucia wechseln",
+   "subtitle": "Steuerkreuz ↓",
+   "text": "• Im Freien Spiel wechselst du mit ↓ auf dem Steuerkreuz zwischen den beiden.\n• Lucia ist erst nach ihrer Entlassung frei spielbar; vorher spielst du überwiegend Jason. Ab einem bestimmten Punkt der Story kannst du frei wechseln.\n• Statt zu wechseln kannst du den Partner auch anrufen und zu dir holen.\n• In manchen Missionen ist die Figur fest vorgegeben.\n• Viele Aktivitäten (Überfälle, Händchenhalten, Partner-Aktivitäten) zählen für Cheats und Trophäen extra, wenn ihr zu zweit unterwegs seid.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "basics",
+    "steuerung"
+   ]
+  },
+  {
+   "id": "s_money",
+   "cat": "start",
+   "title": "Geld & BuckMe",
+   "subtitle": "Bargeld vs. Bankkonto",
+   "text": "• Am Anfang hast du nur Bargeld. Erst mit der Story-Mission „Buck Me“ bekommst du ein Bankkonto.\n• Bargeld kann beim Tod verloren gehen – zahle es lieber ein oder lagere es im Safehouse.\n• Mit „Buck Me“ wird auch die RydeMe-App freigeschaltet (siehe Schnellreise).\n• Beute aus Überfällen (Schmuck, Drogen, markierte Scheine, Autos) verkaufst du bei Hehlern (Fences).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "geld"
+   ]
+  },
+  {
+   "id": "s_travel",
+   "cat": "start",
+   "title": "Schnellreise (RydeMe)",
+   "subtitle": "Kein klassisches Schnellreisen",
+   "text": "• Es gibt keine normale Schnellreise. Über die RydeMe-App am Handy rufst du ein Auto.\n• Gegen einen Aufpreis (ca. $100) kannst du die Fahrt überspringen und bist direkt am Ziel.\n• Freigeschaltet wird RydeMe mit der Mission „Buck Me“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "steuerung"
+   ]
+  },
+  {
+   "id": "s_cops",
+   "cat": "start",
+   "title": "Polizei abschütteln",
+   "subtitle": "Heat & Fahndungslevel",
+   "text": "• Die Polizei merkt sich Kleidung und Fluchtfahrzeug. Fahrzeug wechseln und umziehen hilft, die Suche abzubrechen.\n• Leg dir ein paar Outfits und Waffen in den Kofferraum deines eigenen Autos – Umziehen ist der schnellste Weg, unerkannt zu werden.\n• Für Flucht aus Banken: ein schnelles Motorrad durch den Verkehr, danach auf ein anderes Fahrzeug umsteigen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "polizei"
+   ]
+  },
+  {
+   "id": "s_focus",
+   "cat": "start",
+   "title": "Fähigkeiten & Werte",
+   "subtitle": "Focus, Ausdauer, Gesundheit",
+   "text": "• Jason und Lucia haben je drei Werte, die du trainieren kannst (im Menü „Jason & Lucia“). Workouts im Fitnessstudio lohnen sich – 100 Workouts schalten außerdem den Body-Armor-Cheat frei.\n• Jason kann mit Focus Schwachstellen von Gegnern erkennen, auch nicht-tödliche Treffer.\n• Kleiner Trick: Füttere Jasons Schlange Dolores, das gibt früh einen Focus-Bonus.\n• Leises Vorgehen bringt den Ruf „Professional“, zu viel Gewalt den Ruf „Psycho“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "s_icons",
+   "cat": "start",
+   "title": "Karten-Symbole verstehen",
+   "subtitle": "Welche Mission ist Pflicht?",
+   "text": "• Pinkes Symbol mit schwarzer Schrift = Pflicht-Hauptmission.\n• Schwarzes Symbol mit pinker Schrift = optionale Mission.\n• Lila Symbole = Nebenaufgaben.\n• Die meisten Sammelobjekte stehen nicht auf der Karte. Stunts und einige andere bekommen erst nach dem Finden ein Symbol.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "karte"
+   ]
+  },
+  {
+   "id": "s_time",
+   "cat": "start",
+   "title": "Tag & Nacht",
+   "subtitle": "Zeit überspringen",
+   "text": "• Ein Spieltag dauert deutlich länger als in GTA 5.\n• In Jasons Haus kannst du schlafen und so die Tageszeit wählen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "basics"
+   ]
+  },
+  {
+   "id": "s_missable",
+   "cat": "start",
+   "title": "Verpassbare Dinge",
+   "subtitle": "Nur wenig ist verpassbar",
+   "text": "• Die erste Meditation (in Jasons Haus) gibt es nur in Kapitel 1 – nach „Down to Earth“ Lucias Einladung annehmen.\n• Für die 100 %-Checkliste selbst ist nichts verpassbar.\n• Juweliere werden erst ab „Yasmani's Jewelry Jobs“ (Mitte Kapitel 3) als Raubziel freigeschaltet.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "verpassbar"
+   ]
+  },
+  {
+   "id": "c_jason",
+   "cat": "figuren",
+   "title": "Jason Duval",
+   "subtitle": "Spielbare Hauptfigur",
+   "text": "Wuchs zwischen Gaunern und Betrügern auf, war bei der Army und arbeitete danach für Drogenschmuggler in den Keys. Er wohnt in Key Lento und will mit Lucia ein besseres Leben.",
+   "spoiler": "Jason und Lucia haben einen gemeinsamen Sohn, Tomas – von ihm erfuhr Jason erst, als Lucia schon im Gefängnis saß.",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "protagonist"
+   ]
+  },
+  {
+   "id": "c_lucia",
+   "cat": "figuren",
+   "title": "Lucia Caminos",
+   "subtitle": "Spielbare Hauptfigur",
+   "text": "Von ihrem Vater zur Kämpferin ausgebildet. Sie sitzt zu Beginn im Leonida Penitentiary und will nach der Entlassung neu anfangen. Erste spielbare Frau seit den Anfängen der Serie. Ihre Mutter ist Mia Caminos, ihre frühere Zellengenossin Kat Rosselli.",
+   "spoiler": "Lucia ist die Mutter von Tomas, dem Sohn von ihr und Jason.",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "protagonist"
+   ]
+  },
+  {
+   "id": "c_cal",
+   "cat": "figuren",
+   "title": "Cal Hampton",
+   "subtitle": "Jasons Kumpel",
+   "text": "Jasons Freund und ein Geschäftspartner von Brian. Bleibt am liebsten zu Hause, hört den Funk der Küstenwache ab und ist ganz entspannt paranoid. Gibt auch die Nebenmission „Catch A Bigger Fish“ – und ein Angel-Duell mit ihm bringt eine Trophäe.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_brian",
+   "cat": "figuren",
+   "title": "Brian Heder",
+   "subtitle": "Drogenschmuggler alter Schule · Jasons Vermieter",
+   "text": "Ein Schmuggler aus der guten alten Keys-Zeit. Betreibt eine Bootswerft, über die Ware läuft, und lässt andere die Drecksarbeit machen. Verheiratet mit Lori (Ehefrau Nr. 3). Zu seinem Umfeld gehören Pilot Donnie, Broker Arnold und Mieterin Mandy.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_boobie",
+   "cat": "figuren",
+   "title": "Boobie Ike",
+   "subtitle": "Vice-City-Legende",
+   "text": "Hat sich aus kriminellen Anfängen ein legales Imperium aufgebaut: Immobilien, ein Stripclub und ein Tonstudio. Am meisten liegt ihm das Label Only Raw Records am Herzen, das er mit Dre'Quan führt.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_drequan",
+   "cat": "figuren",
+   "title": "Dre'Quan Priest",
+   "subtitle": "Musiker und Hustler",
+   "text": "Hat mit Dealen Geld verdient, wollte aber immer in die Musik. Leitet mit Boobie Only Raw Records und hat die Real Dimez unter Vertrag. Sein Kontakt Manuel holt Jason in die Gruppe der Straßenrennfahrer „Hit 'n' Run VC“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_dimez",
+   "cat": "figuren",
+   "title": "Real Dimez (Bae-Luxe & Roxy)",
+   "subtitle": "Rap-Duo · Only Raw Records",
+   "text": "Die beiden sind seit der Highschool beste Freundinnen und haben sich mit Rap-Tracks und Social Media eine Fangemeinde aufgebaut. Ein früher Hit entstand mit dem Rapper DWNPLY.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_raul",
+   "cat": "figuren",
+   "title": "Raul Bautista",
+   "subtitle": "Erfahrener Bankräuber",
+   "text": "Selbstbewusst, charmant und gerissen. Stellt Crews zusammen und sucht Talente, die große Risiken eingehen. Zu seiner Crew gehören Andrea, Felipe und Technik-Mann Karim; für den großen Job will er die Sicherheitsexpertin Nicole Park.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_kat",
+   "cat": "figuren",
+   "title": "Kat Rosselli",
+   "subtitle": "Lucias frühere Zellengenossin",
+   "text": "Ist mit dem wohlhabenden Mattia Tauro zusammen, der Verbindungen zu mächtigen Leuten andeutet.",
+   "spoiler": "Als Jason und Lucia sie wiedertreffen, ist Kat schwanger.",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_mia",
+   "cat": "figuren",
+   "title": "Mia Caminos",
+   "subtitle": "Lucias Mutter",
+   "text": "Hat in Vice City ein eigenes Geschäft eröffnet, wo Lucia sie wiederfindet (Mission „Mami Knows Best“).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_donnie",
+   "cat": "figuren",
+   "title": "Donnie",
+   "subtitle": "Pilot in Brians Schmuggelgeschäft",
+   "text": "Fliegt Drogenladungen in den Keys und wirft Pakete aus seinem Flugzeug ab.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_lori",
+   "cat": "figuren",
+   "title": "Lori Heder",
+   "subtitle": "Brians dritte Ehefrau",
+   "text": "Kümmert sich sowohl um die Bootswerft als auch um die geschäftliche Seite der Operation.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_mandy",
+   "cat": "figuren",
+   "title": "Mandy",
+   "subtitle": "Brians Mieterin in den Keys",
+   "text": "Jason sammelt bei ihr die Miete ein (Mission „Pipework“) – sie hat ein Auge auf ihn geworfen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_moses",
+   "cat": "figuren",
+   "title": "Moses",
+   "subtitle": "Mechaniker in Port Gellhorn",
+   "text": "Registriert und kauft billige, nicht nachverfolgbare gestohlene Fahrzeuge. Wichtiger Abnehmer für gestohlene Autos (zählt für „Vehicles Fenced“).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_randy",
+   "cat": "figuren",
+   "title": "Randy",
+   "subtitle": "Auto-Auftraggeber",
+   "text": "Hat eine Wunschliste mit Fahrzeugen, die er gestohlen haben will – diese Jobs zahlen besonders gut.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_vicki",
+   "cat": "figuren",
+   "title": "Vicki",
+   "subtitle": "Tänzerin im Delights (Port Gellhorn)",
+   "text": "Wohnt in Zimmer 10 im Starlet Motel. Ihr Chef ist Frankie Delight, ihr Kontakt der Kleindealer Dunk.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_linda",
+   "cat": "figuren",
+   "title": "Linda",
+   "subtitle": "Managerin des Starlet Motel (Kelly County)",
+   "text": "Lucia bringt Jason zur Erholung ins Starlet Motel.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_kenton",
+   "cat": "figuren",
+   "title": "Kenton",
+   "subtitle": "Taucher-Auftraggeber",
+   "text": "Seine Questreihe führt zu den Unterwasser-Fundstücken und Schatz-Sets (Kenton's Treasures).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_kirk",
+   "cat": "figuren",
+   "title": "Kirk",
+   "subtitle": "Exzentrischer Jäger",
+   "text": "Behauptet, von Skunk-Ape-Pollen entstellt worden zu sein, und jagt besessen dem Sumpfmonster hinterher.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_bret",
+   "cat": "figuren",
+   "title": "Bret",
+   "subtitle": "Jagd-Kontakt",
+   "text": "Gibt Jason Jagdaufträge (Target Decks). Alle 15 sind Teil der 100 %-Checkliste.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_billy",
+   "cat": "figuren",
+   "title": "Billy",
+   "subtitle": "Biker & Schlammfan",
+   "text": "Lädt in den Thrillbilly Mud Club ein und nimmt dich auf verschiedene Jobs mit.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_yago",
+   "cat": "figuren",
+   "title": "Yago",
+   "subtitle": "Straßenrennfahrer",
+   "text": "Brüllt seine Gegner an, während er Rennen fährt. Du wirst später sein Mentor.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_andy",
+   "cat": "figuren",
+   "title": "Andy",
+   "subtitle": "Cellerica-Questgeberin",
+   "text": "Führt dich in die merkwürdige Cellerica-Welt ein – mit Gebühr und Initiation.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_tyrone",
+   "cat": "figuren",
+   "title": "Tyrone",
+   "subtitle": "Auftraggeber gegen Drogenlabore",
+   "text": "Mit ihm nimmst du die „Kitty Litter“-Labore auseinander.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_pete",
+   "cat": "figuren",
+   "title": "Pilot Pete",
+   "subtitle": "Flugpost-Aufträge (Kapitel 4)",
+   "text": "Bietet Jason Abwurf-Lieferjobs mit dem Flugzeug an.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_yasmani",
+   "cat": "figuren",
+   "title": "Yasmani",
+   "subtitle": "Gibt Überfall-Jobs ab Kapitel 3",
+   "text": "Bietet unter anderem Juwelier-Überfälle an. Erst danach kannst du Juweliere selbst ausrauben.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_shirley",
+   "cat": "figuren",
+   "title": "Shirley",
+   "subtitle": "Jasons Nachbarin in Key Lento",
+   "text": "Hat zwei optionale Nebenmissionen in Kapitel 1.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_kyle",
+   "cat": "figuren",
+   "title": "Kyle",
+   "subtitle": "Sprühflugzeug-Pilot · McKittrick Farm",
+   "text": "Seine Farm liegt in der Nähe des Starlet Motel; er sucht per Flyer nach Helfern.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_wyman",
+   "cat": "figuren",
+   "title": "Wyman",
+   "subtitle": "Sammler & Schrotthändler",
+   "text": "Betreibt Wyman's World Auto Salvage. Die Questreihe mit ihm (alte Autos finden und restaurieren) gibt es nur in der Ultimate Edition.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_evelyn",
+   "cat": "figuren",
+   "title": "Evelyn Andrews & Benedict Halifax",
+   "subtitle": "Antiquitäten in Capri",
+   "text": "Ihr bringt ihnen in „Dubious Provenance“ eine Statue.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "c_others",
+   "cat": "figuren",
+   "title": "Weitere Namen",
+   "subtitle": "Kleinere Rollen",
+   "text": "Joey (Coastal Auto Care, repariert Jasons '70 Ganado), Dunk (Kleindealer in Port Gellhorn), Doctor Bill („with the Pill“), Frankie Delight (Delights-Club), Manuel (Dre'Quans Kontakt), Stefanie Gates (Sozialarbeiterin im Strafvollzug), Valentina & Petra Navarro (Megamundo), Camilo (Livestreamer), Macca the Gator (Zeichentrickfigur aus „Macca Friends“).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": []
+  },
+  {
+   "id": "r_overview",
+   "cat": "regionen",
+   "title": "Leonida im Überblick",
+   "subtitle": "6 Regionen",
+   "text": "Leonida ist Rockstars Version von Florida. Die sechs großen Gegenden: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia und Mount Kalaga National Park. Die Karte gilt als die größte aller Rockstar-Spiele.\n\nCounties (Bezirke): Vice-Dale (Vice City), Leonard (Nordosten), Ambrosia (Mitte), Kelly (Nordwesten, Port Gellhorn), Mariana (Südwesten: Grassrivers, Keys, Key Lento, Capri), Lummox (Norden: Mount Kalaga).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "karte"
+   ]
+  },
+  {
+   "id": "r_vc",
+   "cat": "regionen",
+   "title": "Vice City",
+   "subtitle": "Südosten · Vice-Dale County",
+   "text": "Die glitzernde Metropole nach Vorbild Miami: Art-déco-Hotels, Ocean Drive, Vice Beach und Ocean Beach, Little-Cuba-Flair und der VC Port als Kreuzfahrt-Hauptstadt. Stockyard ist ein Viertel mit mehreren Ultimate-Edition-Läden. Dort spielt die Story ab etwa der Mitte.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "stadt"
+   ]
+  },
+  {
+   "id": "r_keys",
+   "cat": "regionen",
+   "title": "Leonida Keys",
+   "subtitle": "Inselkette im Süden · Mariana County",
+   "text": "Tropische Inseln mit Booten, Airbooten und viel Wasser. Hier liegt Key Lento mit Jasons Haus – der Startpunkt der Story. In der Nähe: Capri und ein Meditationsplatz auf einer Sandbank.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "start"
+   ]
+  },
+  {
+   "id": "r_grass",
+   "cat": "regionen",
+   "title": "Grassrivers",
+   "subtitle": "Sumpfland im Südwesten",
+   "text": "Leonidas Everglades: Mangroven, Alligatoren und raue Typen. Ideal fürs Airboat – und Kirk sucht hier nach dem Skunk Ape.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "natur"
+   ]
+  },
+  {
+   "id": "r_gellhorn",
+   "cat": "regionen",
+   "title": "Port Gellhorn",
+   "subtitle": "Westküste · Kelly County",
+   "text": "„Leonidas vergessene Küste“: ein früherer Urlaubsort mit billigen Motels, geschlossenen Attraktionen und leeren Einkaufszeilen rund um einen Arbeitshafen. Hier liegen der Delights-Club, das Starlet Motel und Moses' Werkstatt. Im Kelly County gibt es außerdem mehrere Meditationsplätze.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "stadt"
+   ]
+  },
+  {
+   "id": "r_ambrosia",
+   "cat": "regionen",
+   "title": "Ambrosia",
+   "subtitle": "Mitte · am Lake Leonida",
+   "text": "Industriegegend mit der Zuckerraffinerie Allied Crystal als Wahrzeichen, fest in der Hand von Bikern.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "land"
+   ]
+  },
+  {
+   "id": "r_kalaga",
+   "cat": "regionen",
+   "title": "Mount Kalaga National Park",
+   "subtitle": "Norden · Lummox County",
+   "text": "Die riesige Wildnis an der Nordgrenze: Berge, Wasserfälle und einsame Straßen. Mehrere Meditationsplätze liegen hier, darunter der letzte auf einem Gipfel mit Steinkreis.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "natur"
+   ]
+  },
+  {
+   "id": "r_shops",
+   "cat": "regionen",
+   "title": "Läden & Dienste",
+   "subtitle": "Wie viele es von allem gibt",
+   "text": "Ammu-Nation: 24 · Mod-Shops: 14 · Pay 'n' Spray: 19 · Tankstellen: 57 · Waschanlagen: 6 · Garagen: 12 · Fitnessstudios: 9 · Stripclubs: 3 · Kleidungsläden: 67 · Schuhläden: 17 · Friseur & Beauty: 18 · Tattoo-Studios: 11 · Elektronik: 15 · Kioske: 72 · Fast Food: 21 · Cafés & Imbiss: 87 · Spirituosen: 14 · Bars: 122 · Streetfood-Stände: 118 · Bahnhöfe: 25 · Fähr-Terminals: 2 · Hehler: 7",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "läden"
+   ]
+  },
+  {
+   "id": "m_001",
+   "cat": "story",
+   "title": "Prologue",
+   "subtitle": "Mission 1",
+   "text": "Aufgabe: Der Einstieg in die Geschichte",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_002",
+   "cat": "story",
+   "title": "Gone Fishing",
+   "subtitle": "Mission 2",
+   "text": "Aufgabe: Erster Auftrag in den Keys",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_003",
+   "cat": "story",
+   "title": "Gear Up",
+   "subtitle": "Mission 3",
+   "text": "Aufgabe: Eine weitere Waffe besorgen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_004",
+   "cat": "story",
+   "title": "Lab Fees",
+   "subtitle": "Mission 4",
+   "text": "Aufgabe: Brians Miete einsammeln",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_005",
+   "cat": "story",
+   "title": "Just a Scratch",
+   "subtitle": "Mission 5",
+   "text": "Aufgabe: Dein Auto reparieren lassen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_006",
+   "cat": "story",
+   "title": "Unwanted Attention",
+   "subtitle": "Mission 6",
+   "text": "Aufgabe: Bei Cal vorbeischauen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_007",
+   "cat": "story",
+   "title": "Pipework",
+   "subtitle": "Mission 7",
+   "text": "Aufgabe: Mandys Miete einsammeln",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_008",
+   "cat": "story",
+   "title": "Hey Arnold!",
+   "subtitle": "Mission 8",
+   "text": "Aufgabe: Brian treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_009",
+   "cat": "story",
+   "title": "Island Dreams",
+   "subtitle": "Mission 9",
+   "text": "Aufgabe: Für Kenton arbeiten",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_010",
+   "cat": "story",
+   "title": "Feng Shui",
+   "subtitle": "Mission 10",
+   "text": "Aufgabe: Cal treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_011",
+   "cat": "story",
+   "title": "Lebensmittel abholen & abliefern",
+   "subtitle": "Mission 11 · optional",
+   "text": "Aufgabe: Einkauf holen und vorbeibringen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_012",
+   "cat": "story",
+   "title": "Blumen kaufen",
+   "subtitle": "Mission 12 · optional",
+   "text": "Aufgabe: Blumen besorgen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_013",
+   "cat": "story",
+   "title": "Halskette für Lucia",
+   "subtitle": "Mission 13 · optional",
+   "text": "Aufgabe: Eine Kette für Lucia kaufen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_014",
+   "cat": "story",
+   "title": "Get The Chop",
+   "subtitle": "Mission 14 · optional",
+   "text": "Aufgabe: Zum Friseur",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_015",
+   "cat": "story",
+   "title": "Lucias Kleidung holen",
+   "subtitle": "Mission 15 · optional",
+   "text": "Aufgabe: Kleidung für Lucia besorgen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_016",
+   "cat": "story",
+   "title": "Coming Home",
+   "subtitle": "Mission 16",
+   "text": "Aufgabe: Lucias Entlassung",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_017",
+   "cat": "story",
+   "title": "Clean Up After Donnie",
+   "subtitle": "Mission 17",
+   "text": "Aufgabe: Donnies Abwurf",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_018",
+   "cat": "story",
+   "title": "Buck Me",
+   "subtitle": "Mission 18",
+   "text": "Aufgabe: Bankkonto eröffnen (schaltet BuckMe und RydeMe frei)",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_019",
+   "cat": "story",
+   "title": "Down to Earth",
+   "subtitle": "Mission 19",
+   "text": "Aufgabe: Brian treffen – danach ist die verpassbare Meditation in Jasons Haus möglich",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_020",
+   "cat": "story",
+   "title": "Bargeld bei BuckMe einzahlen",
+   "subtitle": "Mission 20",
+   "text": "Aufgabe: Geld aufs Konto bringen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_021",
+   "cat": "story",
+   "title": "Save for the Future",
+   "subtitle": "Mission 21",
+   "text": "Aufgabe: Für die Zukunft sparen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_022",
+   "cat": "story",
+   "title": "Die verlorenen Drogen finden",
+   "subtitle": "Mission 22 · optional",
+   "text": "Aufgabe: Verlorene Ware aufspüren",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_023",
+   "cat": "story",
+   "title": "Day Release",
+   "subtitle": "Mission 23",
+   "text": "Aufgabe: Mattia & Kat treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_024",
+   "cat": "story",
+   "title": "Clock Out",
+   "subtitle": "Mission 24 · optional",
+   "text": "Aufgabe: Feierabend machen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_025",
+   "cat": "story",
+   "title": "Clear Skies",
+   "subtitle": "Mission 25",
+   "text": "Aufgabe: Donnie bei einem Job begleiten",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_026",
+   "cat": "story",
+   "title": "Building a Life",
+   "subtitle": "Mission 26",
+   "text": "Aufgabe: Sich ein Leben aufbauen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_027",
+   "cat": "story",
+   "title": "Swamped",
+   "subtitle": "Mission 27",
+   "text": "Aufgabe: Brian treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_028",
+   "cat": "story",
+   "title": "Don Gone",
+   "subtitle": "Mission 28",
+   "text": "Aufgabe: Zu Donnies Trailer fahren",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_029",
+   "cat": "story",
+   "title": "Donnie's Lost Drugs",
+   "subtitle": "Mission 29",
+   "text": "Aufgabe: Donnies verschwundene Ware",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_030",
+   "cat": "story",
+   "title": "Recalibration",
+   "subtitle": "Mission 30",
+   "text": "Aufgabe: Mit Lucia reden",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_031",
+   "cat": "story",
+   "title": "Tourist Trap",
+   "subtitle": "Mission 31",
+   "text": "Aufgabe: Mattias Angebot annehmen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_032",
+   "cat": "story",
+   "title": "Home Sweet Home",
+   "subtitle": "Mission 32",
+   "text": "Aufgabe: Ein neues Zuhause",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_033",
+   "cat": "story",
+   "title": "Discharge Time",
+   "subtitle": "Mission 33",
+   "text": "Aufgabe: Zeit zu gehen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_034",
+   "cat": "story",
+   "title": "What's in the Bag?",
+   "subtitle": "Mission 34",
+   "text": "Aufgabe: Was ist in der Tasche?",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_035",
+   "cat": "story",
+   "title": "Take Care of Jason",
+   "subtitle": "Mission 35",
+   "text": "Aufgabe: Krankenschwester spielen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_036",
+   "cat": "story",
+   "title": "Overnight Charges",
+   "subtitle": "Mission 36",
+   "text": "Aufgabe: Mit Linda, der Managerin, reden",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_037",
+   "cat": "story",
+   "title": "Just Moved In",
+   "subtitle": "Mission 37",
+   "text": "Aufgabe: Frisch eingezogen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_038",
+   "cat": "story",
+   "title": "Girl's Trip",
+   "subtitle": "Mission 38",
+   "text": "Aufgabe: Schmerzmittel finden",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_039",
+   "cat": "story",
+   "title": "Eine Waffe besorgen",
+   "subtitle": "Mission 39 · optional",
+   "text": "Aufgabe: Eine Waffe abholen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_040",
+   "cat": "story",
+   "title": "Moses",
+   "subtitle": "Mission 40",
+   "text": "Aufgabe: Ein Fahrzeug zu Moses bringen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_041",
+   "cat": "story",
+   "title": "New Look",
+   "subtitle": "Mission 41",
+   "text": "Aufgabe: Neues Aussehen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_042",
+   "cat": "story",
+   "title": "How Do I Look?",
+   "subtitle": "Mission 42",
+   "text": "Aufgabe: Wie sehe ich aus?",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_043",
+   "cat": "story",
+   "title": "Painkiller Supplier",
+   "subtitle": "Mission 43",
+   "text": "Aufgabe: Den Schmerzmittel-Lieferanten finden",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_044",
+   "cat": "story",
+   "title": "Ambulance Chaser",
+   "subtitle": "Mission 44",
+   "text": "Aufgabe: Den Krankenwagen wegbringen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_045",
+   "cat": "story",
+   "title": "Behind on Payments",
+   "subtitle": "Mission 45",
+   "text": "Aufgabe: Mit Zahlungen im Rückstand",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_046",
+   "cat": "story",
+   "title": "Slam Dunk",
+   "subtitle": "Mission 46",
+   "text": "Aufgabe: Schmerzmittel finden",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_047",
+   "cat": "story",
+   "title": "Daily Driver",
+   "subtitle": "Mission 47",
+   "text": "Aufgabe: Den Crawler für Moses stehlen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_048",
+   "cat": "story",
+   "title": "Breakfast Run",
+   "subtitle": "Mission 48",
+   "text": "Aufgabe: Nach Jason sehen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_049",
+   "cat": "story",
+   "title": "Coffee Break",
+   "subtitle": "Mission 49",
+   "text": "Aufgabe: Kaffeepause (Kapitel 2)",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_050",
+   "cat": "story",
+   "title": "Avery Pawn überfallen",
+   "subtitle": "Mission 50 · optional",
+   "text": "Aufgabe: Pfandhaus ausrauben",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_051",
+   "cat": "story",
+   "title": "Kingpin Bowling überfallen",
+   "subtitle": "Mission 51 · optional",
+   "text": "Aufgabe: Bowlingbahn ausrauben",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_052",
+   "cat": "story",
+   "title": "Impounded Vehicle",
+   "subtitle": "Mission 52 · optional",
+   "text": "Aufgabe: Abgeschlepptes Fahrzeug zurückholen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "m_053",
+   "cat": "story",
+   "title": "Prepare for Vice City",
+   "subtitle": "Mission 53",
+   "text": "Aufgabe: Den Umzug vorbereiten",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_054",
+   "cat": "story",
+   "title": "Afternoon Delight",
+   "subtitle": "Mission 54",
+   "text": "Aufgabe: Vickis Chef ausrauben",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_055",
+   "cat": "story",
+   "title": "Checking Out",
+   "subtitle": "Mission 55",
+   "text": "Aufgabe: Nach Vice City umziehen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_056",
+   "cat": "story",
+   "title": "Welcome to Vice City",
+   "subtitle": "Mission 56",
+   "text": "Aufgabe: Ankunft in der Stadt",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_057",
+   "cat": "story",
+   "title": "Dealer's Choice",
+   "subtitle": "Mission 57",
+   "text": "Aufgabe: Dre'Quan besuchen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_058",
+   "cat": "story",
+   "title": "Dubious Provenance",
+   "subtitle": "Mission 58",
+   "text": "Aufgabe: Den Antiquitätenladen besuchen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_059",
+   "cat": "story",
+   "title": "Mami Knows Best",
+   "subtitle": "Mission 59",
+   "text": "Aufgabe: Mia wiedersehen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_060",
+   "cat": "story",
+   "title": "Here, Kitty Kitty",
+   "subtitle": "Mission 60",
+   "text": "Aufgabe: Mit Tyrone sprechen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_061",
+   "cat": "story",
+   "title": "Boobie Time",
+   "subtitle": "Mission 61",
+   "text": "Aufgabe: Mit Boobie reden",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_062",
+   "cat": "story",
+   "title": "Meet the Heders",
+   "subtitle": "Mission 62",
+   "text": "Aufgabe: Brian & Lori treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_063",
+   "cat": "story",
+   "title": "Yasmani's Jewelry Jobs",
+   "subtitle": "Mission 63",
+   "text": "Aufgabe: Juwelier-Jobs – danach sind Juweliere als Raubziel frei (Mitte Kapitel 3)",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_064",
+   "cat": "story",
+   "title": "Car Service",
+   "subtitle": "Mission 64",
+   "text": "Aufgabe: Ein Auto für Raul stehlen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_065",
+   "cat": "story",
+   "title": "Top Billing",
+   "subtitle": "Mission 65",
+   "text": "Aufgabe: Die Real Dimez live sehen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_066",
+   "cat": "story",
+   "title": "First Impressions",
+   "subtitle": "Mission 66",
+   "text": "Aufgabe: Treffen mit Raul",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_067",
+   "cat": "story",
+   "title": "Crosstown Traffic",
+   "subtitle": "Mission 67",
+   "text": "Aufgabe: Raul treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_068",
+   "cat": "story",
+   "title": "Credit Check",
+   "subtitle": "Mission 68",
+   "text": "Aufgabe: Rauls Crew kennenlernen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_069",
+   "cat": "story",
+   "title": "Clonin' Keys, Makin' Gs",
+   "subtitle": "Mission 69",
+   "text": "Aufgabe: Den Zorrusso für Randy stehlen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_070",
+   "cat": "story",
+   "title": "Ride Or Die",
+   "subtitle": "Mission 70",
+   "text": "Aufgabe: Dre'Quan treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_071",
+   "cat": "story",
+   "title": "Sinfrontera National Bank",
+   "subtitle": "Mission 71",
+   "text": "Aufgabe: Die Bank auskundschaften",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_072",
+   "cat": "story",
+   "title": "Security Expert",
+   "subtitle": "Mission 72",
+   "text": "Aufgabe: Die Sicherheitsexpertin",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_073",
+   "cat": "story",
+   "title": "Caught Slipping",
+   "subtitle": "Mission 73",
+   "text": "Aufgabe: Erwischt",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_074",
+   "cat": "story",
+   "title": "Company Property",
+   "subtitle": "Mission 74",
+   "text": "Aufgabe: Brian treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_075",
+   "cat": "story",
+   "title": "Safe Word",
+   "subtitle": "Mission 75",
+   "text": "Aufgabe: Den Übungssafe stehlen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_076",
+   "cat": "story",
+   "title": "The Missing Link",
+   "subtitle": "Mission 76",
+   "text": "Aufgabe: Andrea treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_077",
+   "cat": "story",
+   "title": "Mall Rats",
+   "subtitle": "Mission 77",
+   "text": "Aufgabe: Billy bei einem Job begleiten",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_078",
+   "cat": "story",
+   "title": "Brother To Brother",
+   "subtitle": "Mission 78",
+   "text": "Aufgabe: Yago Rückendeckung geben",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_079",
+   "cat": "story",
+   "title": "Cooties",
+   "subtitle": "Mission 79",
+   "text": "Aufgabe: Das Musikvideo drehen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_080",
+   "cat": "story",
+   "title": "Hidden Charges",
+   "subtitle": "Mission 80",
+   "text": "Aufgabe: Versteckte Kosten",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_081",
+   "cat": "story",
+   "title": "Bricked Up",
+   "subtitle": "Mission 81",
+   "text": "Aufgabe: Zurück zur Wohnung",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_082",
+   "cat": "story",
+   "title": "South Leonida Real Estate",
+   "subtitle": "Mission 82",
+   "text": "Aufgabe: Mia treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_083",
+   "cat": "story",
+   "title": "The Cartel Heist",
+   "subtitle": "Mission 83",
+   "text": "Aufgabe: Der Kartell-Coup",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_084",
+   "cat": "story",
+   "title": "Ocean Beach",
+   "subtitle": "Mission 84",
+   "text": "Aufgabe: Ocean Beach",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_085",
+   "cat": "story",
+   "title": "Another Life",
+   "subtitle": "Mission 85",
+   "text": "Aufgabe: Ein anderes Leben",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_086",
+   "cat": "story",
+   "title": "Pool Day",
+   "subtitle": "Mission 86",
+   "text": "Aufgabe: Tag am Pool",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_087",
+   "cat": "story",
+   "title": "Company Cars",
+   "subtitle": "Mission 87",
+   "text": "Aufgabe: Mit dem Concierge sprechen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_088",
+   "cat": "story",
+   "title": "Lawyer Up",
+   "subtitle": "Mission 88",
+   "text": "Aufgabe: Abe Gonzalez treffen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_089",
+   "cat": "story",
+   "title": "Heavy Lifting",
+   "subtitle": "Mission 89",
+   "text": "Aufgabe: Raul die Festplatte bringen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_090",
+   "cat": "story",
+   "title": "Party Hard",
+   "subtitle": "Mission 90",
+   "text": "Aufgabe: Als Personenschutz arbeiten",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_091",
+   "cat": "story",
+   "title": "Photo/Shoot",
+   "subtitle": "Mission 91",
+   "text": "Aufgabe: Einen Werbedreh machen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "haupt"
+   ]
+  },
+  {
+   "id": "m_092",
+   "cat": "story",
+   "title": "Bad Driver!",
+   "subtitle": "Mission 92 · optional",
+   "text": "Aufgabe: Felipe finden",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "optional"
+   ]
+  },
+  {
+   "id": "f_01",
+   "cat": "freaks",
+   "title": "Get Shirley's Rum",
+   "subtitle": "Shirley",
+   "text": "Aufgabe: Shirleys Rum besorgen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "shirley"
+   ]
+  },
+  {
+   "id": "f_02",
+   "cat": "freaks",
+   "title": "Steal the Scooter",
+   "subtitle": "Shirley",
+   "text": "Aufgabe: Den Roller klauen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "shirley"
+   ]
+  },
+  {
+   "id": "f_03",
+   "cat": "freaks",
+   "title": "Catch A Bigger Fish",
+   "subtitle": "Cal",
+   "text": "Aufgabe: Einen größeren Fisch fangen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "cal"
+   ]
+  },
+  {
+   "id": "f_04",
+   "cat": "freaks",
+   "title": "Skunk Apeology 101",
+   "subtitle": "Kirk",
+   "text": "Aufgabe: Nach dem Skunk Ape suchen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kirk"
+   ]
+  },
+  {
+   "id": "f_05",
+   "cat": "freaks",
+   "title": "Search for Tree Effigies",
+   "subtitle": "Kirk",
+   "text": "Aufgabe: Baum-Figuren suchen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kirk"
+   ]
+  },
+  {
+   "id": "f_06",
+   "cat": "freaks",
+   "title": "Advanced Skunk Apeonomics",
+   "subtitle": "Kirk",
+   "text": "Aufgabe: Kirk helfen, Mr. Mangrove zu finden",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kirk"
+   ]
+  },
+  {
+   "id": "f_07",
+   "cat": "freaks",
+   "title": "Check Out McKittrick Farm",
+   "subtitle": "Kyle",
+   "text": "Aufgabe: Die McKittrick Farm ansehen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kyle"
+   ]
+  },
+  {
+   "id": "f_08",
+   "cat": "freaks",
+   "title": "Collect Chemicals for Kyle",
+   "subtitle": "Kyle",
+   "text": "Aufgabe: Chemikalien für Kyle sammeln",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kyle"
+   ]
+  },
+  {
+   "id": "f_09",
+   "cat": "freaks",
+   "title": "Buddy?",
+   "subtitle": "Kyle",
+   "text": "Aufgabe: Nach Kyle sehen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kyle"
+   ]
+  },
+  {
+   "id": "f_10",
+   "cat": "freaks",
+   "title": "Veteran Hunted",
+   "subtitle": "Bret",
+   "text": "Aufgabe: Bret treffen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bret"
+   ]
+  },
+  {
+   "id": "f_11",
+   "cat": "freaks",
+   "title": "Steal Vehicles for Moses",
+   "subtitle": "Moses",
+   "text": "Aufgabe: Fahrzeuge für Moses stehlen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "moses"
+   ]
+  },
+  {
+   "id": "f_12",
+   "cat": "freaks",
+   "title": "Collect Moses' Gift",
+   "subtitle": "Moses",
+   "text": "Aufgabe: Moses' Geschenk abholen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "moses"
+   ]
+  },
+  {
+   "id": "f_13",
+   "cat": "freaks",
+   "title": "Thrillbillies",
+   "subtitle": "Billy",
+   "text": "Aufgabe: Den Mud Club besuchen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "billy"
+   ]
+  },
+  {
+   "id": "f_14",
+   "cat": "freaks",
+   "title": "Twist Wrist, Smash, Grab",
+   "subtitle": "Billy",
+   "text": "Aufgabe: Billy bei einem Job begleiten",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "billy"
+   ]
+  },
+  {
+   "id": "f_15",
+   "cat": "freaks",
+   "title": "Mall Rats",
+   "subtitle": "Billy",
+   "text": "Aufgabe: Billy bei einem Job begleiten",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "billy"
+   ]
+  },
+  {
+   "id": "f_16",
+   "cat": "freaks",
+   "title": "The Impaler",
+   "subtitle": "Billy",
+   "text": "Aufgabe: Den Impaler stehlen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "billy"
+   ]
+  },
+  {
+   "id": "f_17",
+   "cat": "freaks",
+   "title": "Hometown Heroes",
+   "subtitle": "Billy",
+   "text": "Aufgabe: Billy bei einem Job begleiten",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "billy"
+   ]
+  },
+  {
+   "id": "f_18",
+   "cat": "freaks",
+   "title": "Join a Street Race",
+   "subtitle": "Yago",
+   "text": "Aufgabe: An einem Straßenrennen teilnehmen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "yago"
+   ]
+  },
+  {
+   "id": "f_19",
+   "cat": "freaks",
+   "title": "Bumper to Bumper",
+   "subtitle": "Yago",
+   "text": "Aufgabe: Yago als Mentor helfen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "yago"
+   ]
+  },
+  {
+   "id": "f_20",
+   "cat": "freaks",
+   "title": "Race Against Yago",
+   "subtitle": "Yago",
+   "text": "Aufgabe: Gegen Yago fahren",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "yago"
+   ]
+  },
+  {
+   "id": "f_21",
+   "cat": "freaks",
+   "title": "Brother to Brother",
+   "subtitle": "Yago",
+   "text": "Aufgabe: Yago Rückendeckung geben",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "yago"
+   ]
+  },
+  {
+   "id": "f_22",
+   "cat": "freaks",
+   "title": "Climbing the Cellerichain",
+   "subtitle": "Andy",
+   "text": "Aufgabe: In die Cellerica einsteigen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "andy"
+   ]
+  },
+  {
+   "id": "f_23",
+   "cat": "freaks",
+   "title": "Pay the Cellerica Fee",
+   "subtitle": "Andy",
+   "text": "Aufgabe: Die Cellerica-Gebühr zahlen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "andy"
+   ]
+  },
+  {
+   "id": "f_24",
+   "cat": "freaks",
+   "title": "Peach!",
+   "subtitle": "Andy",
+   "text": "Aufgabe: Die Cellerica-Initiation",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "andy"
+   ]
+  },
+  {
+   "id": "f_25",
+   "cat": "freaks",
+   "title": "Read the Label",
+   "subtitle": "Andy",
+   "text": "Aufgabe: Den Cellerica-Van zurückholen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "andy"
+   ]
+  },
+  {
+   "id": "f_26",
+   "cat": "freaks",
+   "title": "Puff Puff Pass",
+   "subtitle": "Andy",
+   "text": "Aufgabe: Treffen im Lagerhaus",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "andy"
+   ]
+  },
+  {
+   "id": "f_27",
+   "cat": "freaks",
+   "title": "Take Out Kitty Litter",
+   "subtitle": "Tyrone",
+   "text": "Aufgabe: Die Kitty-Litter-Labs ausschalten",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "tyrone"
+   ]
+  },
+  {
+   "id": "f_28",
+   "cat": "freaks",
+   "title": "Spin On This",
+   "subtitle": "Tyrone",
+   "text": "Aufgabe: Die Labore dichtmachen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "tyrone"
+   ]
+  },
+  {
+   "id": "f_29",
+   "cat": "freaks",
+   "title": "Attend Eddie Acosta's Party",
+   "subtitle": "Eddie Acosta",
+   "text": "Aufgabe: Zu Eddie Acostas Party gehen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "eddie acosta"
+   ]
+  },
+  {
+   "id": "f_30",
+   "cat": "freaks",
+   "title": "The Last Mile: Passing the Torch",
+   "subtitle": "Pilot Pete",
+   "text": "Aufgabe: Petes Flugzeug zurückholen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "pilot pete"
+   ]
+  },
+  {
+   "id": "f_31",
+   "cat": "freaks",
+   "title": "The Last Mile: Backseat Pilot",
+   "subtitle": "Pilot Pete",
+   "text": "Aufgabe: Pakete ausliefern",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "pilot pete"
+   ]
+  },
+  {
+   "id": "f_32",
+   "cat": "freaks",
+   "title": "Pete's Deliveries",
+   "subtitle": "Pilot Pete",
+   "text": "Aufgabe: Petes Lieferungen (3 Teile)",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "pilot pete"
+   ]
+  },
+  {
+   "id": "f_info",
+   "cat": "freaks",
+   "title": "Was bringen Strangers & Freaks?",
+   "subtitle": "Trophäen",
+   "text": "• Silber-Trophäe „Strangers & Freaks“: 8 Questreihen abschließen.\n• Eigene Trophäen für die letzte Mission von Andy, Kenton, Billy, Randy und Tyrone.\n• Für 100 % brauchst du die meisten davon nicht.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "info"
+   ]
+  },
+  {
+   "id": "med_01",
+   "cat": "fundorte",
+   "title": "Meditation: Jason's House",
+   "subtitle": "Balkon von Jasons Haus, Key Lento (Mariana County)",
+   "text": "Ort: Balkon von Jasons Haus, Key Lento (Mariana County)\nZählt: 1× \nVERPASSBAR – nur in Kapitel 1. Nach „Down to Earth“ Lucias Einladung zum Meditieren annehmen. Steht nicht auf der Karte.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_02",
+   "cat": "fundorte",
+   "title": "Meditation: Smooth Sand",
+   "subtitle": "Sandbank westlich von Capri (Mariana County)",
+   "text": "Ort: Sandbank westlich von Capri (Mariana County)\nZählt: 2× \nMit Jason und Lucia je einmal.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_03",
+   "cat": "fundorte",
+   "title": "Meditation: Swamp",
+   "subtitle": "Buckskin Swamp (Kelly County)",
+   "text": "Ort: Buckskin Swamp (Kelly County)\nZählt: 2× \nMit Jason und Lucia je einmal.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_04",
+   "cat": "fundorte",
+   "title": "Meditation: Worn Stone",
+   "subtitle": "Camp Moonflower (Kelly County)",
+   "text": "Ort: Camp Moonflower (Kelly County)\nZählt: 2× \nMit Jason und Lucia je einmal.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_05",
+   "cat": "fundorte",
+   "title": "Meditation: Red Rocks",
+   "subtitle": "Manifest Canyon (Kelly County)",
+   "text": "Ort: Manifest Canyon (Kelly County)\nZählt: 2× \nMit Jason und Lucia je einmal.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_06",
+   "cat": "fundorte",
+   "title": "Meditation: Water Wheel",
+   "subtitle": "Bei der Papiermühle (Lummox County)",
+   "text": "Ort: Bei der Papiermühle (Lummox County)\nZählt: 2× \nMit Jason und Lucia je einmal.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_07",
+   "cat": "fundorte",
+   "title": "Meditation: Jutting Cliff",
+   "subtitle": "Mount Kalaga (Lummox County)",
+   "text": "Ort: Mount Kalaga (Lummox County)\nZählt: 2× \nMit Jason und Lucia je einmal.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_08",
+   "cat": "fundorte",
+   "title": "Meditation: Waterfall",
+   "subtitle": "Nordwestlich von Tallaloko (Lummox County)",
+   "text": "Ort: Nordwestlich von Tallaloko (Lummox County)\nZählt: 2× \nMit Jason und Lucia je einmal.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_09",
+   "cat": "fundorte",
+   "title": "Meditation: Seaside",
+   "subtitle": "Felsstrand (Leonard County)",
+   "text": "Ort: Felsstrand (Leonard County)\nZählt: 2× \nMit Jason und Lucia je einmal.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "med_10",
+   "cat": "fundorte",
+   "title": "Meditation: Ascent Mountain",
+   "subtitle": "Gipfel mit Steinkreis (Lummox County)",
+   "text": "Ort: Gipfel mit Steinkreis (Lummox County)\nZählt: 1× \nWird erst frei, wenn alle anderen Plätze erledigt sind. Braucht beide zusammen, frühestens nach „Coffee Break“ (Kapitel 2).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "fo_medinfo",
+   "cat": "fundorte",
+   "title": "Meditation – Überblick",
+   "subtitle": "18 Meditationen an 10 Orten",
+   "text": "• Die meisten Plätze zählen doppelt: einmal mit Jason, einmal mit Lucia.\n• 15 von 18 reichen für 100 %, alle 18 für die Trophäe „Positive Mental Attitude“.\n• 50 Meditationen insgesamt schalten den Filter-Cheat „Fast Forward“ frei.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "fo_landmark29",
+   "cat": "fundorte",
+   "title": "WAiNK-Landmark: Big Entrance",
+   "subtitle": "Vice Beach › Dalton Island",
+   "text": "Einer der WAiNK-Scan-Orte (Kuriositäten). Weitere bekannte Fundorte kommen per Online-Update dazu.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "waink"
+   ]
+  },
+  {
+   "id": "fo_wyman",
+   "cat": "fundorte",
+   "title": "Wyman-Questreihe starten (Ultimate)",
+   "subtitle": "Nach dem '67 Vapid Dominator Buggy",
+   "text": "Nachdem du den Dominator Buggy geholt hast, schreibt Wyman dir. Danach unter Karte › Erkundung (Lupe) › Find Cars for Wyman (lila „W“).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "ultimate"
+   ]
+  },
+  {
+   "id": "fo_flamingo",
+   "cat": "fundorte",
+   "title": "Kokain-Flamingos erkennen",
+   "subtitle": "Flamingos mit schwarz-weißem Schnabel",
+   "text": "Schieß auf Flamingos mit schwarz-weißem Schnabel – sie lassen Kokain fallen, das du an Hehler verkaufen kannst. 125 gibt es, 100 brauchst du für 100 %, 50 schalten den Flamingo-Cheat frei.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_01",
+   "cat": "sammeln",
+   "title": "Fahrzeuge (Progress-Datenbank)",
+   "subtitle": "557 insgesamt",
+   "text": "277 Basismodelle + 280 Sondervarianten. Mit WAiNK scannen; 200 Basismodelle für 100 %, 100 entdeckte Fahrzeuge für „Whip it Good“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 557,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_02",
+   "cat": "sammeln",
+   "title": "Waffen",
+   "subtitle": "196 insgesamt",
+   "text": "53 Schusswaffen, 9 Nahkampf, 4 Sprengstoffe, 130 Varianten. 50 Standardwaffen für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 196,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_03",
+   "cat": "sammeln",
+   "title": "Tiere",
+   "subtitle": "255 insgesamt",
+   "text": "61 Jagdtiere, 35 Fische, 18 Säugetiere, 34 Katzen & Hunde, 6 Reptilien, 60 Vögel, 18 Wassertiere, 23 sonstige. Mit dem Fernglas studieren – 100 für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 255,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_04",
+   "cat": "sammeln",
+   "title": "Ausrüstung",
+   "subtitle": "12 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 12,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_05",
+   "cat": "sammeln",
+   "title": "WAiNK: Landmarks",
+   "subtitle": "31 insgesamt",
+   "text": "Mit der WAiNK-App am Handy scannen. 100 WAiNK-Scans insgesamt für Trophäe und 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 31,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_06",
+   "cat": "sammeln",
+   "title": "WAiNK: Kuriositäten",
+   "subtitle": "35 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 35,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_07",
+   "cat": "sammeln",
+   "title": "WAiNK: Skulpturen",
+   "subtitle": "23 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 23,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_08",
+   "cat": "sammeln",
+   "title": "WAiNK: No-Flusher-Tags",
+   "subtitle": "23 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 23,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_09",
+   "cat": "sammeln",
+   "title": "Ahol Street Art (Geographies of Trash)",
+   "subtitle": "112 insgesamt",
+   "text": "10 Matratzen, 8 Reifen, 9 Räder, 9 Kühlschränke, 7 Sessel, 8 Fernseher, 15 Container, 13 Pylonen, 11 Eimer, 13 Paletten, 9 Stühle.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 112,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_10",
+   "cat": "sammeln",
+   "title": "1010-Wandbilder",
+   "subtitle": "5 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 5,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_11",
+   "cat": "sammeln",
+   "title": "Unterwasser-Fundstücke",
+   "subtitle": "33 insgesamt",
+   "text": "Kommen aus Kentons Questreihe (Schiffswracks). Alle 33 für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 33,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_12",
+   "cat": "sammeln",
+   "title": "Kenton-Sets",
+   "subtitle": "7 insgesamt",
+   "text": "5 von 7 für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 7,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_13",
+   "cat": "sammeln",
+   "title": "Magazine, Bücher & Comics",
+   "subtitle": "27 insgesamt",
+   "text": "Zusammen mit den Büchertausch-Orten 34 Stück; 30 für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 27,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_14",
+   "cat": "sammeln",
+   "title": "Büchertausch (Book Swaps)",
+   "subtitle": "7 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 7,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_15",
+   "cat": "sammeln",
+   "title": "Kokain-Flamingos",
+   "subtitle": "125 insgesamt",
+   "text": "100 für 100 %, 50 für den Cheat „Inflatable Flamingo“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 125,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_16",
+   "cat": "sammeln",
+   "title": "Besondere Playlists",
+   "subtitle": "2 insgesamt",
+   "text": "Zwei Poster scannen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_17",
+   "cat": "sammeln",
+   "title": "Styles",
+   "subtitle": "79 insgesamt",
+   "text": "13 Magazin-Styles für Jason, 15 für Lucia, 17 Magazin-Tattoos, 34 Luxusuhren. 70 für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 79,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_18",
+   "cat": "sammeln",
+   "title": "Luxusuhren",
+   "subtitle": "34 insgesamt",
+   "text": "10 Uhren = Cheat „Move Time Forward“, 20 = „Pause Time of Day“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 34,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_19",
+   "cat": "sammeln",
+   "title": "Girlypop-Fahrzeuge",
+   "subtitle": "16 insgesamt",
+   "text": "Alle 16 entdecken = Filter-Cheat „Neon Jungle“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 16,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "col_20",
+   "cat": "sammeln",
+   "title": "Wyman's Cars (Ultimate)",
+   "subtitle": "5 insgesamt",
+   "text": "Nur in der Ultimate Edition.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 5,
+   "tags": [
+    "sammeln"
+   ]
+  },
+  {
+   "id": "card_01",
+   "cat": "sammeln",
+   "title": "Karten: Vice City Flamingos",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“. Komplett = Filter-Cheat „Bubblegum“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_02",
+   "cat": "sammeln",
+   "title": "Karten: Vice City Narcos",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_03",
+   "cat": "sammeln",
+   "title": "Karten: Vice City Manatees",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_04",
+   "cat": "sammeln",
+   "title": "Karten: Vice City Club De Fútbol",
+   "subtitle": "Sammelkarten-Set · 30 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 30,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_05",
+   "cat": "sammeln",
+   "title": "Karten: Liberty City Swingers",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_06",
+   "cat": "sammeln",
+   "title": "Karten: Liberty City Penetrators",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_07",
+   "cat": "sammeln",
+   "title": "Karten: Liberty City Wrath",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_08",
+   "cat": "sammeln",
+   "title": "Karten: Los Santos Corkers",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_09",
+   "cat": "sammeln",
+   "title": "Karten: Los Santos Panic",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_10",
+   "cat": "sammeln",
+   "title": "Karten: Los Santos Pounders",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_11",
+   "cat": "sammeln",
+   "title": "Karten: Backyard Wrestling",
+   "subtitle": "Sammelkarten-Set · 12 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 12,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_12",
+   "cat": "sammeln",
+   "title": "Karten: America's Next Top Hooker",
+   "subtitle": "Sammelkarten-Set · 24 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 24,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_13",
+   "cat": "sammeln",
+   "title": "Karten: Delights Dancers",
+   "subtitle": "Sammelkarten-Set · 18 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 18,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_14",
+   "cat": "sammeln",
+   "title": "Karten: Jack of Hearts Dancers",
+   "subtitle": "Sammelkarten-Set · 36 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 36,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_15",
+   "cat": "sammeln",
+   "title": "Karten: Nine1Nine Dancers",
+   "subtitle": "Sammelkarten-Set · 36 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 36,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_16",
+   "cat": "sammeln",
+   "title": "Karten: The Legends of Ratface",
+   "subtitle": "Sammelkarten-Set · 36 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 36,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_17",
+   "cat": "sammeln",
+   "title": "Karten: Right Wing: America's Hero",
+   "subtitle": "Sammelkarten-Set · 36 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 36,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "card_18",
+   "cat": "sammeln",
+   "title": "Karten: Ed Comics Universe",
+   "subtitle": "Sammelkarten-Set · 36 Karten",
+   "text": "Duplikate gibt es oft an anderen Orten. 15 komplette Sets für 100 %, 3 für die Trophäe „Don't Touch My Deck“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 36,
+   "tags": [
+    "karten"
+   ]
+  },
+  {
+   "id": "act_01",
+   "cat": "aktiv",
+   "title": "Einzigartige Rennen",
+   "subtitle": "40 insgesamt",
+   "text": "30 Siege für 100 %, 20 verschiedene für „Earn Cash, Not Kudos“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 40,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_02",
+   "cat": "aktiv",
+   "title": "Renn-Challenges (Gold)",
+   "subtitle": "13 insgesamt",
+   "text": "10 Gold für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 13,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_03",
+   "cat": "aktiv",
+   "title": "Schießstand-Gold",
+   "subtitle": "42 insgesamt",
+   "text": "14 Challenges mit je 3 Gold an zwei Schießständen. Alle 42 für 100 % und „The Shootist“. Vorher einen Waiver-Pass kaufen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 42,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_04",
+   "cat": "aktiv",
+   "title": "Arcade-Spiele",
+   "subtitle": "4 insgesamt",
+   "text": "Einfach starten und wieder beenden reicht für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 4,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_05",
+   "cat": "aktiv",
+   "title": "Billard-Gegner",
+   "subtitle": "7 insgesamt",
+   "text": "5 schlagen für 100 % – in Bars und Cafés.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 7,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_06",
+   "cat": "aktiv",
+   "title": "Golfplätze",
+   "subtitle": "5 insgesamt",
+   "text": "3 Minigolf, 2 richtige Golfplätze. 2 Minigolf-Plätze für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 5,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_07",
+   "cat": "aktiv",
+   "title": "Basketballkörbe",
+   "subtitle": "100 insgesamt",
+   "text": "An 90 verschiedenen Körben treffen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 100,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_08",
+   "cat": "aktiv",
+   "title": "Stunt-Sprünge",
+   "subtitle": "130 insgesamt",
+   "text": "Teil der insgesamt 397 Stunts. 50 Stunt-Sprünge = Cheat „Unlimited Nitrous“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 130,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_09",
+   "cat": "aktiv",
+   "title": "Unter Brücken durch",
+   "subtitle": "202 insgesamt",
+   "text": "Der schnellste Weg zu den 300 Stunts für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 202,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_10",
+   "cat": "aktiv",
+   "title": "Knife Flights",
+   "subtitle": "40 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 40,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_11",
+   "cat": "aktiv",
+   "title": "BASE-Jumps",
+   "subtitle": "25 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 25,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_12",
+   "cat": "aktiv",
+   "title": "Drohnen-Zeitrennen (Top Fun)",
+   "subtitle": "42 insgesamt",
+   "text": "14 Orte mit je 3 Rennen. Alle für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 42,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_13",
+   "cat": "aktiv",
+   "title": "Challenges",
+   "subtitle": "80 insgesamt",
+   "text": "8 Familien (Survival, Kampf, Fitness, Shopping, Erkundung, Fahrzeug, Sport, Krimi). 70 für 100 %, alle = Cheat „Hauners P-996 Lazer“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 80,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_14",
+   "cat": "aktiv",
+   "title": "Brets Target Decks",
+   "subtitle": "15 insgesamt",
+   "text": "Nur mit Jason. Alle 15 für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 15,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_15",
+   "cat": "aktiv",
+   "title": "Gang-Operationen",
+   "subtitle": "39 insgesamt",
+   "text": "Bei allen die Wertsachen plündern. Zu zweit 25 = Filter „Pinhole“.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 39,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_16",
+   "cat": "aktiv",
+   "title": "Bank-Jobs",
+   "subtitle": "22 insgesamt",
+   "text": "14 kleine Banken, 8 große mit Tresor. Bei großen Banken gepanzerten Geldtransportern folgen (spätere Freischaltung).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 22,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_17",
+   "cat": "aktiv",
+   "title": "Payday Loans",
+   "subtitle": "7 insgesamt",
+   "text": "Kassierer und Safe im Hinterzimmer ausrauben, dann fliehen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 7,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_18",
+   "cat": "aktiv",
+   "title": "Smash 'n' Grabs",
+   "subtitle": "35 insgesamt",
+   "text": "Pfandhäuser und Juweliere (ab „Yasmani's Jewelry Jobs“). 34 für 100 %.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 35,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_19",
+   "cat": "aktiv",
+   "title": "Hehler (Fences)",
+   "subtitle": "7 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 7,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "act_20",
+   "cat": "aktiv",
+   "title": "Kontakte",
+   "subtitle": "10 insgesamt",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 10,
+   "tags": [
+    "aktivität"
+   ]
+  },
+  {
+   "id": "ch_howto",
+   "cat": "cheats",
+   "title": "So funktionieren Cheats",
+   "subtitle": "Erst nach der Story",
+   "text": "• Cheats gibt es erst, wenn du die Story durch hast – dann taucht unter Fortschritt › Cheats eine Liste auf.\n• Jeder Cheat muss einzeln freigeschaltet werden. Vorher eingeben bringt nichts.\n• Eingabe: ↑ auf dem Steuerkreuz (Handy öffnen), L1/LB halten, R1/RB drücken, dann den Code mit dem Steuerkreuz.\n• Achtung: Ein aktiver Cheat sperrt Trophäen und das Speichern. Vorher speichern! Geld aus dem $250.000-Cheat landet nie in einem normalen Spielstand.\n• „Code noch unbekannt“ heißt: Der Code ist noch nicht gefunden – kommt per Update.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "info"
+   ]
+  },
+  {
+   "id": "ch_01",
+   "cat": "cheats",
+   "title": "$250,000",
+   "subtitle": "Spieler · Gibt sofort $250.000",
+   "text": "Wirkung: Gibt sofort $250.000\nCode: ↑ → ↓ ← ↑ ← ↓ →\nFreischalten: Story beenden",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_02",
+   "cat": "cheats",
+   "title": "Drunk",
+   "subtitle": "Spieler · Du und dein Partner seid betrunken",
+   "text": "Wirkung: Du und dein Partner seid betrunken\nCode: noch unbekannt\nFreischalten: $2.500 für Alkohol ausgeben",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_03",
+   "cat": "cheats",
+   "title": "Raise Heat Level",
+   "subtitle": "Spieler · Erhöht das Heat-Level überall",
+   "text": "Wirkung: Erhöht das Heat-Level überall\nCode: ← ↓ → ↓ ↑ ↓ ↑\nFreischalten: 25× ein 3-Sterne-Fahndungslevel abschütteln",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_04",
+   "cat": "cheats",
+   "title": "Raise Wanted Level",
+   "subtitle": "Spieler · Erhöht das Fahndungslevel",
+   "text": "Wirkung: Erhöht das Fahndungslevel\nCode: noch unbekannt\nFreischalten: 50× ein 3-Sterne-Fahndungslevel abschütteln",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_05",
+   "cat": "cheats",
+   "title": "Unlimited Focus",
+   "subtitle": "Spieler · Focus geht nie aus",
+   "text": "Wirkung: Focus geht nie aus\nCode: ↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →\nFreischalten: Story beenden",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_06",
+   "cat": "cheats",
+   "title": "No Fall Damage",
+   "subtitle": "Spieler · Kein Fallschaden",
+   "text": "Wirkung: Kein Fallschaden\nCode: noch unbekannt\nFreischalten: 20× einen freien Fall aus 40 ft überleben",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_07",
+   "cat": "cheats",
+   "title": "Parachute",
+   "subtitle": "Spieler · Fallschirm ins Inventar",
+   "text": "Wirkung: Fallschirm ins Inventar\nCode: noch unbekannt\nFreischalten: 50 Fallschirm-/BASE-Sprünge aus mindestens 300 ft",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_08",
+   "cat": "cheats",
+   "title": "Body Armor",
+   "subtitle": "Spieler · Schutzweste ins Inventar",
+   "text": "Wirkung: Schutzweste ins Inventar\nCode: ↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓\nFreischalten: 100 Workouts",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_09",
+   "cat": "cheats",
+   "title": "Repair Vehicle",
+   "subtitle": "Spieler · Repariert dein Fahrzeug",
+   "text": "Wirkung: Repariert dein Fahrzeug\nCode: noch unbekannt\nFreischalten: 10 Rennen auf Gellhorn Raceway, Thrillbilly Mud Club und Boone Speedway gewinnen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_10",
+   "cat": "cheats",
+   "title": "Unlimited Nitrous",
+   "subtitle": "Spieler · Nitro und Sprit gehen nie aus",
+   "text": "Wirkung: Nitro und Sprit gehen nie aus\nCode: noch unbekannt\nFreischalten: 50 Stunt-Sprünge",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "spieler"
+   ]
+  },
+  {
+   "id": "ch_11",
+   "cat": "cheats",
+   "title": "Max Ammo",
+   "subtitle": "Kampf · Füllt alle Munition auf",
+   "text": "Wirkung: Füllt alle Munition auf\nCode: ↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←\nFreischalten: 25× mindestens Bronze am Schießstand",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_12",
+   "cat": "cheats",
+   "title": "Infinite Ammo",
+   "subtitle": "Kampf · Munition geht nie aus",
+   "text": "Wirkung: Munition geht nie aus\nCode: ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓\nFreischalten: 25× mindestens Silber am Schießstand",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_13",
+   "cat": "cheats",
+   "title": "No Reload",
+   "subtitle": "Kampf · Unendlich Munition ohne Nachladen",
+   "text": "Wirkung: Unendlich Munition ohne Nachladen\nCode: ↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑\nFreischalten: 25× Gold am Schießstand",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_14",
+   "cat": "cheats",
+   "title": "All Explosive Weapons",
+   "subtitle": "Kampf · Alle Sprengwaffen mit voller Munition",
+   "text": "Wirkung: Alle Sprengwaffen mit voller Munition\nCode: noch unbekannt\nFreischalten: 100 Granaten werfen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_15",
+   "cat": "cheats",
+   "title": "Incendiary Ammo",
+   "subtitle": "Kampf · Brandmunition",
+   "text": "Wirkung: Brandmunition\nCode: noch unbekannt\nFreischalten: 100 Gegner mit Feuer verbrennen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_16",
+   "cat": "cheats",
+   "title": "Exploding Bottles",
+   "subtitle": "Kampf · Flaschen explodieren bei Treffern",
+   "text": "Wirkung: Flaschen explodieren bei Treffern\nCode: noch unbekannt\nFreischalten: 100 Molotows werfen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_17",
+   "cat": "cheats",
+   "title": "Explosive Shotgun",
+   "subtitle": "Kampf · Mason & Keen Shortstraw mit Sprengpatronen",
+   "text": "Wirkung: Mason & Keen Shortstraw mit Sprengpatronen\nCode: noch unbekannt\nFreischalten: 100 Gegner mit Explosionsschaden treffen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_18",
+   "cat": "cheats",
+   "title": "Hauners H-AT",
+   "subtitle": "Kampf · Raketenwerfer ins Inventar",
+   "text": "Wirkung: Raketenwerfer ins Inventar\nCode: noch unbekannt\nFreischalten: 100 Fahrzeuge in die Luft jagen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_19",
+   "cat": "cheats",
+   "title": "Attack Force",
+   "subtitle": "Kampf · Kugeln und Schläge schleudern Ziele weg",
+   "text": "Wirkung: Kugeln und Schläge schleudern Ziele weg\nCode: ↓ ↑ ← ← → ↓ ↓ ↑ ↓\nFreischalten: Story beenden",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_20",
+   "cat": "cheats",
+   "title": "Exploding Balls",
+   "subtitle": "Kampf · Sportbälle explodieren beim Aufprall",
+   "text": "Wirkung: Sportbälle explodieren beim Aufprall\nCode: ↓ ↑ ← ← → ↓ ↓ ↑ →\nFreischalten: 20 Gegner mit Explosionsschaden treffen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_21",
+   "cat": "cheats",
+   "title": "Vehicle Force",
+   "subtitle": "Kampf · Zusammenstöße schleudern Ziele weg",
+   "text": "Wirkung: Zusammenstöße schleudern Ziele weg\nCode: ↓ ↑ ← ← → ↓ ← ↑ ↓\nFreischalten: 25 Gegner mit einem Fahrzeug töten (Zivilisten zählen)",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kampf"
+   ]
+  },
+  {
+   "id": "ch_22",
+   "cat": "cheats",
+   "title": "Interstate Ambulance",
+   "subtitle": "Fahrzeug · Krankenwagen",
+   "text": "Wirkung: Krankenwagen\nCode: noch unbekannt\nFreischalten: Im Fortschritts-Menü entdecken",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_23",
+   "cat": "cheats",
+   "title": "Airboat 09",
+   "subtitle": "Fahrzeug · Airboat",
+   "text": "Wirkung: Airboat\nCode: noch unbekannt\nFreischalten: 5 Survival-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_24",
+   "cat": "cheats",
+   "title": "Bravado Banshee",
+   "subtitle": "Fahrzeug · Sportwagen",
+   "text": "Wirkung: Sportwagen\nCode: noch unbekannt\nFreischalten: Alle Kampf-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_25",
+   "cat": "cheats",
+   "title": "Tuff BMX",
+   "subtitle": "Fahrzeug · BMX-Rad",
+   "text": "Wirkung: BMX-Rad\nCode: noch unbekannt\nFreischalten: 5 Fitness-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_26",
+   "cat": "cheats",
+   "title": "Maibatsu Boomazoom",
+   "subtitle": "Fahrzeug · Fahrzeug",
+   "text": "Wirkung: Fahrzeug\nCode: ← ↑ → ↓ ← ← ↑ ←\nFreischalten: 5 Shopping-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_27",
+   "cat": "cheats",
+   "title": "Nagasaki Carbon RS",
+   "subtitle": "Fahrzeug · Motorrad",
+   "text": "Wirkung: Motorrad\nCode: noch unbekannt\nFreischalten: Alle Erkundungs-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_28",
+   "cat": "cheats",
+   "title": "'65 Vapid Dominator",
+   "subtitle": "Fahrzeug · Muscle-Car",
+   "text": "Wirkung: Muscle-Car\nCode: noch unbekannt\nFreischalten: Alle Fitness-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_29",
+   "cat": "cheats",
+   "title": "Progen Emerus",
+   "subtitle": "Fahrzeug · Supersportwagen",
+   "text": "Wirkung: Supersportwagen\nCode: noch unbekannt\nFreischalten: Alle Fahrzeug-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_30",
+   "cat": "cheats",
+   "title": "Inflatable Flamingo",
+   "subtitle": "Fahrzeug · Aufblasbarer Flamingo",
+   "text": "Wirkung: Aufblasbarer Flamingo\nCode: noch unbekannt\nFreischalten: 50 Kokain-Flamingos zerstören",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_31",
+   "cat": "cheats",
+   "title": "MTL Pumper",
+   "subtitle": "Fahrzeug · Feuerwehr-Pumpe",
+   "text": "Wirkung: Feuerwehr-Pumpe\nCode: ← ↑ → ↓ ← → → ↑\nFreischalten: Noch unklar (vermutlich entdecken)",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_32",
+   "cat": "cheats",
+   "title": "Vapid Stanier G2 Taxi",
+   "subtitle": "Fahrzeug · Taxi",
+   "text": "Wirkung: Taxi\nCode: noch unbekannt\nFreischalten: 5 Sport-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_33",
+   "cat": "cheats",
+   "title": "Hauners P-996 Lazer",
+   "subtitle": "Fahrzeug · Kampfjet",
+   "text": "Wirkung: Kampfjet\nCode: noch unbekannt\nFreischalten: Alle Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_34",
+   "cat": "cheats",
+   "title": "HVY Bulldozer",
+   "subtitle": "Fahrzeug · Bulldozer",
+   "text": "Wirkung: Bulldozer\nCode: ← ↑ → ↓ ← → → ↓\nFreischalten: Im Fortschritts-Menü entdecken",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_35",
+   "cat": "cheats",
+   "title": "Lapwing Mallard",
+   "subtitle": "Fahrzeug · Flugzeug",
+   "text": "Wirkung: Flugzeug\nCode: noch unbekannt\nFreischalten: 5 Fahrzeug-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_36",
+   "cat": "cheats",
+   "title": "Brimstone Golfer",
+   "subtitle": "Fahrzeug · Golfwagen",
+   "text": "Wirkung: Golfwagen\nCode: noch unbekannt\nFreischalten: Alle Sport-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_37",
+   "cat": "cheats",
+   "title": "Hauners Rhino Tank",
+   "subtitle": "Fahrzeug · Panzer",
+   "text": "Wirkung: Panzer\nCode: noch unbekannt\nFreischalten: Alle Survival-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_38",
+   "cat": "cheats",
+   "title": "Maibatsu Sanchez",
+   "subtitle": "Fahrzeug · Geländemotorrad",
+   "text": "Wirkung: Geländemotorrad\nCode: noch unbekannt\nFreischalten: 5 Krimi-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_39",
+   "cat": "cheats",
+   "title": "Nagasaki Sea Sparrow",
+   "subtitle": "Fahrzeug · Hubschrauber",
+   "text": "Wirkung: Hubschrauber\nCode: noch unbekannt\nFreischalten: 5 Erkundungs-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_40",
+   "cat": "cheats",
+   "title": "Speeder 700 GT",
+   "subtitle": "Fahrzeug · Speedboot",
+   "text": "Wirkung: Speedboot\nCode: noch unbekannt\nFreischalten: 5 Kampf-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_41",
+   "cat": "cheats",
+   "title": "Truffade Thrax",
+   "subtitle": "Fahrzeug · Hypercar",
+   "text": "Wirkung: Hypercar\nCode: noch unbekannt\nFreischalten: Alle Shopping-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_42",
+   "cat": "cheats",
+   "title": "Western Zombie Bobber",
+   "subtitle": "Fahrzeug · Chopper",
+   "text": "Wirkung: Chopper\nCode: noch unbekannt\nFreischalten: Alle Krimi-Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "fahrzeug"
+   ]
+  },
+  {
+   "id": "ch_43",
+   "cat": "cheats",
+   "title": "Move Time Forward",
+   "subtitle": "Umgebung · Uhrzeit vorspulen",
+   "text": "Wirkung: Uhrzeit vorspulen\nCode: noch unbekannt\nFreischalten: 10 Sammler-Uhren finden",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "umgebung"
+   ]
+  },
+  {
+   "id": "ch_44",
+   "cat": "cheats",
+   "title": "Pause Time of Day",
+   "subtitle": "Umgebung · Uhrzeit anhalten",
+   "text": "Wirkung: Uhrzeit anhalten\nCode: noch unbekannt\nFreischalten: 20 Sammler-Uhren finden",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "umgebung"
+   ]
+  },
+  {
+   "id": "ch_45",
+   "cat": "cheats",
+   "title": "Cycle Weather",
+   "subtitle": "Umgebung · Wetter durchschalten",
+   "text": "Wirkung: Wetter durchschalten\nCode: ↓ → ↑ ↓ → ↑ →\nFreischalten: Story beenden",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "umgebung"
+   ]
+  },
+  {
+   "id": "ch_46",
+   "cat": "cheats",
+   "title": "Golden Hour",
+   "subtitle": "Filter · Goldener Farbton im Breitbild",
+   "text": "Wirkung: Goldener Farbton im Breitbild\nCode: noch unbekannt\nFreischalten: Insgesamt 4 Stunden Händchen halten",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_47",
+   "cat": "cheats",
+   "title": "Powdered Sugar",
+   "subtitle": "Filter · Welt wird weiß mit Glitzer",
+   "text": "Wirkung: Welt wird weiß mit Glitzer\nCode: noch unbekannt\nFreischalten: Allen Weltraumschrott mit WAiNK scannen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_48",
+   "cat": "cheats",
+   "title": "Pinhole",
+   "subtitle": "Filter · Lochkamera-Look",
+   "text": "Wirkung: Lochkamera-Look\nCode: noch unbekannt\nFreischalten: 25 Gang-Operationen mit dem Partner",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_49",
+   "cat": "cheats",
+   "title": "Neon Jungle",
+   "subtitle": "Filter · Neon-Highlights überall",
+   "text": "Wirkung: Neon-Highlights überall\nCode: noch unbekannt\nFreischalten: Alle 16 Girlypop-Fahrzeuge entdecken",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_50",
+   "cat": "cheats",
+   "title": "Yesteryear",
+   "subtitle": "Filter · Schwarz-Weiß-Röhrenfernseher",
+   "text": "Wirkung: Schwarz-Weiß-Röhrenfernseher\nCode: noch unbekannt\nFreischalten: Den Ridgeway entdecken",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_51",
+   "cat": "cheats",
+   "title": "Cataclysm",
+   "subtitle": "Filter · Trüber Rauch überall",
+   "text": "Wirkung: Trüber Rauch überall\nCode: ↓ ↓ ↑ → → ↑ ← ← → →\nFreischalten: Marthas Vamos im Fortschritts-Menü entdecken",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_52",
+   "cat": "cheats",
+   "title": "Videotape",
+   "subtitle": "Filter · VHS-Look",
+   "text": "Wirkung: VHS-Look\nCode: noch unbekannt\nFreischalten: 50 Aktivitäten mit dem Partner",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_53",
+   "cat": "cheats",
+   "title": "Dark Mirror",
+   "subtitle": "Filter · Welt steht kopf und wird schwarz",
+   "text": "Wirkung: Welt steht kopf und wird schwarz\nCode: noch unbekannt\nFreischalten: $500.000 mit Fahrzeugverkäufen verdienen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_54",
+   "cat": "cheats",
+   "title": "Migraine",
+   "subtitle": "Filter · Verschwommen und verzerrt",
+   "text": "Wirkung: Verschwommen und verzerrt\nCode: noch unbekannt\nFreischalten: 6 Minuten bei 6 Sternen überleben",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_55",
+   "cat": "cheats",
+   "title": "Dollhouse",
+   "subtitle": "Filter · Knallige Farben, schmales Bild",
+   "text": "Wirkung: Knallige Farben, schmales Bild\nCode: ↓ ↓ ↑ → → ↑ ← ← ↓ →\nFreischalten: 8 Stunden mit dem Partner verbringen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_56",
+   "cat": "cheats",
+   "title": "Bubblegum",
+   "subtitle": "Filter · Lila-gelbe Welt mit Glitzer",
+   "text": "Wirkung: Lila-gelbe Welt mit Glitzer\nCode: noch unbekannt\nFreischalten: Alle 24 Karten „Vice City Flamingos“",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_57",
+   "cat": "cheats",
+   "title": "Fast Forward",
+   "subtitle": "Filter · Bewegungsunschärfe, schnelle Wolken",
+   "text": "Wirkung: Bewegungsunschärfe, schnelle Wolken\nCode: noch unbekannt\nFreischalten: 50 Meditationen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_58",
+   "cat": "cheats",
+   "title": "Fisheye",
+   "subtitle": "Filter · Fischaugen-Objektiv",
+   "text": "Wirkung: Fischaugen-Objektiv\nCode: noch unbekannt\nFreischalten: 100 Fische fangen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_59",
+   "cat": "cheats",
+   "title": "Faded Glory",
+   "subtitle": "Filter · Farb-Röhrenfernseher",
+   "text": "Wirkung: Farb-Röhrenfernseher\nCode: ↓ ↓ ↑ → → ↑ ← ← ← →\nFreischalten: 50 Läden mit dem Partner ausrauben",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_60",
+   "cat": "cheats",
+   "title": "Pixel Art",
+   "subtitle": "Filter · Verpixelt",
+   "text": "Wirkung: Verpixelt\nCode: noch unbekannt\nFreischalten: $250.000 mit Sammlerstücken verdienen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "ch_61",
+   "cat": "cheats",
+   "title": "Hellscape",
+   "subtitle": "Filter · Rot-orange Hitzeflimmern",
+   "text": "Wirkung: Rot-orange Hitzeflimmern\nCode: noch unbekannt\nFreischalten: 100 Polizeifahrzeuge stehlen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "filter"
+   ]
+  },
+  {
+   "id": "tr_01",
+   "cat": "trophaen",
+   "title": "Vice Got a Price!",
+   "subtitle": "Platin",
+   "text": "So geht's: Alle anderen Trophäen holen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "platin"
+   ]
+  },
+  {
+   "id": "tr_02",
+   "cat": "trophaen",
+   "title": "A Long Road",
+   "subtitle": "Gold",
+   "text": "So geht's: 100 % erreichen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "gold"
+   ]
+  },
+  {
+   "id": "tr_03",
+   "cat": "trophaen",
+   "title": "Strangers & Freaks",
+   "subtitle": "Silber",
+   "text": "So geht's: 8 Strangers-Questreihen abschließen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "silber"
+   ]
+  },
+  {
+   "id": "tr_04",
+   "cat": "trophaen",
+   "title": "Road to Rehabilitation",
+   "subtitle": "Bronze",
+   "text": "So geht's: Andys letzte Mission",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_05",
+   "cat": "trophaen",
+   "title": "This Was No Boat Accident",
+   "subtitle": "Bronze",
+   "text": "So geht's: Kentons letzte Mission",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_06",
+   "cat": "trophaen",
+   "title": "The Lone Rider",
+   "subtitle": "Bronze",
+   "text": "So geht's: Billys letzte Mission",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_07",
+   "cat": "trophaen",
+   "title": "Supply & Demand",
+   "subtitle": "Bronze",
+   "text": "So geht's: Randys letzte Mission",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_08",
+   "cat": "trophaen",
+   "title": "Spin On This!",
+   "subtitle": "Bronze",
+   "text": "So geht's: Tyrones letzte Mission",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_09",
+   "cat": "trophaen",
+   "title": "Fair Game",
+   "subtitle": "Bronze",
+   "text": "So geht's: Ein einzigartiges Tier für Bret jagen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_10",
+   "cat": "trophaen",
+   "title": "Cunning Stunts",
+   "subtitle": "Silber",
+   "text": "So geht's: 250 Stunts",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "silber"
+   ]
+  },
+  {
+   "id": "tr_11",
+   "cat": "trophaen",
+   "title": "The Shootist",
+   "subtitle": "Silber",
+   "text": "So geht's: Gold in jeder Schießstand-Challenge",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "silber"
+   ]
+  },
+  {
+   "id": "tr_12",
+   "cat": "trophaen",
+   "title": "Master of None",
+   "subtitle": "Bronze",
+   "text": "So geht's: Jede Aktivitätsart einmal ausprobieren",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_13",
+   "cat": "trophaen",
+   "title": "Top Fun",
+   "subtitle": "Bronze",
+   "text": "So geht's: An jedem Ort ein Drohnenrennen gewinnen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_14",
+   "cat": "trophaen",
+   "title": "Earn Cash, Not Kudos",
+   "subtitle": "Bronze",
+   "text": "So geht's: 20 verschiedene Rennen gewinnen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_15",
+   "cat": "trophaen",
+   "title": "Baited My Tackle",
+   "subtitle": "Bronze",
+   "text": "So geht's: Cal beim Angeln schlagen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_16",
+   "cat": "trophaen",
+   "title": "Stick Fiddler",
+   "subtitle": "Bronze",
+   "text": "So geht's: Ein Arcade-Spiel abschließen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_17",
+   "cat": "trophaen",
+   "title": "Positive Mental Attitude",
+   "subtitle": "Bronze",
+   "text": "So geht's: An jedem Meditationsplatz meditieren",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_18",
+   "cat": "trophaen",
+   "title": "Let's Go Bowling",
+   "subtitle": "Bronze",
+   "text": "So geht's: Einen Bowling-Follow-through bei Kolt & Associates",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_19",
+   "cat": "trophaen",
+   "title": "Don't Touch My Deck",
+   "subtitle": "Silber",
+   "text": "So geht's: 3 Sammelkarten-Sets komplett",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "silber"
+   ]
+  },
+  {
+   "id": "tr_20",
+   "cat": "trophaen",
+   "title": "You WAiNKer!",
+   "subtitle": "Silber",
+   "text": "So geht's: 100 WAiNK-Orte",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "silber"
+   ]
+  },
+  {
+   "id": "tr_21",
+   "cat": "trophaen",
+   "title": "One Last Thing",
+   "subtitle": "Bronze",
+   "text": "So geht's: 50 Challenges",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_22",
+   "cat": "trophaen",
+   "title": "Whip it Good",
+   "subtitle": "Bronze",
+   "text": "So geht's: 100 Fahrzeuge entdecken",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_23",
+   "cat": "trophaen",
+   "title": "The Goodtime State",
+   "subtitle": "Bronze",
+   "text": "So geht's: Ganz Leonida erkunden",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_24",
+   "cat": "trophaen",
+   "title": "In The Beginning",
+   "subtitle": "Bronze",
+   "text": "So geht's: Einen Cocktail mit Meerblick an einem Strand genießen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_25",
+   "cat": "trophaen",
+   "title": "Maximum Withdrawal",
+   "subtitle": "Silber",
+   "text": "So geht's: 5 Banktresore ausrauben und entkommen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "silber"
+   ]
+  },
+  {
+   "id": "tr_26",
+   "cat": "trophaen",
+   "title": "Hot Together",
+   "subtitle": "Bronze",
+   "text": "So geht's: Mit dem Partner ein 4-Sterne-Fahndungslevel abschütteln",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_27",
+   "cat": "trophaen",
+   "title": "Retail Therapy",
+   "subtitle": "Bronze",
+   "text": "So geht's: Mit dem Partner 3 Läden nacheinander ausrauben, ohne die Fahndung zu verlieren",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_28",
+   "cat": "trophaen",
+   "title": "Sneakthief",
+   "subtitle": "Bronze",
+   "text": "So geht's: Einen Juwelier unentdeckt ausrauben",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_29",
+   "cat": "trophaen",
+   "title": "A Classic Blitz Play",
+   "subtitle": "Bronze",
+   "text": "So geht's: Einen Geldtransporter ausrauben und entkommen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_30",
+   "cat": "trophaen",
+   "title": "Pest Control",
+   "subtitle": "Bronze",
+   "text": "So geht's: Bei jeder Gang eine illegale Operation ausrauben",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_31",
+   "cat": "trophaen",
+   "title": "Capital Offense",
+   "subtitle": "Bronze",
+   "text": "So geht's: Sich aus einem Autohaus-Showroom herauscrashen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_32",
+   "cat": "trophaen",
+   "title": "Dime on the Dollar",
+   "subtitle": "Bronze",
+   "text": "So geht's: $250.000 markierte Scheine waschen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_33",
+   "cat": "trophaen",
+   "title": "Gunslinger",
+   "subtitle": "Bronze",
+   "text": "So geht's: 5 Gegner mit einem einzigen Combat Focus erledigen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_34",
+   "cat": "trophaen",
+   "title": "Ten Pin",
+   "subtitle": "Bronze",
+   "text": "So geht's: Gegner mit einem Nahkampf-Drive-by umhauen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_35",
+   "cat": "trophaen",
+   "title": "Catch Me If You Can",
+   "subtitle": "Bronze",
+   "text": "So geht's: Einen „außerplanmäßigen Abflug“ am VCIA hinlegen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_36",
+   "cat": "trophaen",
+   "title": "Actions Speak Louder Than Words",
+   "subtitle": "Bronze",
+   "text": "So geht's: Entscheidungen mit Folgen treffen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_37",
+   "cat": "trophaen",
+   "title": "Treat Yo Self",
+   "subtitle": "Bronze",
+   "text": "So geht's: $100.000 in Läden ausgeben",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_38",
+   "cat": "trophaen",
+   "title": "Little Boxes",
+   "subtitle": "Bronze",
+   "text": "So geht's: Alle Garagen kaufen",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_39",
+   "cat": "trophaen",
+   "title": "On the Spot",
+   "subtitle": "Bronze",
+   "text": "So geht's: 10 Fahrzeuge in der Scooter-Bros-App registrieren",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_40",
+   "cat": "trophaen",
+   "title": "The Truth Is Out There",
+   "subtitle": "Bronze",
+   "text": "So geht's: Hängt mit einem Story-Moment zusammen (genaue Bedingung noch unklar)",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_41",
+   "cat": "trophaen",
+   "title": "Challenging Tank",
+   "subtitle": "Bronze",
+   "text": "So geht's: Bedingung noch unklar",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_42",
+   "cat": "trophaen",
+   "title": "Personal Best",
+   "subtitle": "Bronze",
+   "text": "So geht's: Bedingung noch unklar",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_43",
+   "cat": "trophaen",
+   "title": "Bad Luck, I Guess",
+   "subtitle": "Bronze",
+   "text": "So geht's: Bedingung noch unklar",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_44",
+   "cat": "trophaen",
+   "title": "Just Like Paradise",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: „Gone Fishing“ abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_45",
+   "cat": "trophaen",
+   "title": "Paradise Lost",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: Kapitel 1 abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_46",
+   "cat": "trophaen",
+   "title": "Tits Ass Drug Money",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: Kapitel 2 abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_47",
+   "cat": "trophaen",
+   "title": "Vice City, Baby!",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: Kapitel 3 abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_48",
+   "cat": "trophaen",
+   "title": "Top of the World, Ma",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: Kapitel 4 abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_49",
+   "cat": "trophaen",
+   "title": "You Gotta Know When to Get Off",
+   "subtitle": "Gold · Story",
+   "text": "So geht's: Die letzte Story-Mission abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "gold"
+   ]
+  },
+  {
+   "id": "tr_50",
+   "cat": "trophaen",
+   "title": "Trust",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: „Breakfast Run“ abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_51",
+   "cat": "trophaen",
+   "title": "Break the Bank",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: „The Cartel Heist“ abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_52",
+   "cat": "trophaen",
+   "title": "Family Matters",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: „Child's Play“ abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_53",
+   "cat": "trophaen",
+   "title": "DWNFALL",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: „Headliners“ abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_54",
+   "cat": "trophaen",
+   "title": "Hi-Jacked",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: „VCIA Takedown“ abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "tr_55",
+   "cat": "trophaen",
+   "title": "Snow Storm",
+   "subtitle": "Bronze · Story",
+   "text": "So geht's: „Operation Savage Glory“ abschließen",
+   "spoiler": "",
+   "hideTitle": true,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "story",
+    "bronze"
+   ]
+  },
+  {
+   "id": "h_01",
+   "cat": "hundert",
+   "title": "Story abschließen",
+   "subtitle": "abhaken",
+   "text": "Die Checkliste selbst siehst du erst nach der Story unter Fortschritt › Statistik › 100 %. Alles vorher zählt schon mit.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_02",
+   "cat": "hundert",
+   "title": "Optionale Aufgaben",
+   "subtitle": "100 nötig",
+   "text": "Kommt beim Spielen fast von allein.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 100,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_03",
+   "cat": "hundert",
+   "title": "Gang-Operationen",
+   "subtitle": "39 von 39 nötig",
+   "text": "Alle Wertsachen plündern. Sie respawnen nach einer Weile.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 39,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_04",
+   "cat": "hundert",
+   "title": "Bank-Jobs",
+   "subtitle": "22 von 22 nötig",
+   "text": "Kassenschublade und Safe in jeder kleinen Bank; bei großen später auch den Tresor.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 22,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_05",
+   "cat": "hundert",
+   "title": "Payday Loans",
+   "subtitle": "7 von 7 nötig",
+   "text": "Kasse und Hinterzimmer-Safe, dann fliehen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 7,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_06",
+   "cat": "hundert",
+   "title": "Smash 'n' Grabs",
+   "subtitle": "34 von 35 nötig",
+   "text": "Vitrinen und Safe bei Juwelieren und Pfandhäusern.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 34,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_07",
+   "cat": "hundert",
+   "title": "Stick Ups (Läden überfallen)",
+   "subtitle": "50 von 91 nötig",
+   "text": "Kioske, Fast-Food- oder Spirituosenläden.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 50,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_08",
+   "cat": "hundert",
+   "title": "$100.000 Drogen verhehlt",
+   "subtitle": "abhaken",
+   "text": "Drogen aus Gang-Operationen und Flamingos verkaufen – kommt nebenbei.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_09",
+   "cat": "hundert",
+   "title": "$100.000 Schmuck verhehlt",
+   "subtitle": "abhaken",
+   "text": "Kommt durch Überfälle nebenbei.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_10",
+   "cat": "hundert",
+   "title": "$250.000 markierte Scheine verhehlt",
+   "subtitle": "abhaken",
+   "text": "Aus Banken und Payday Loans.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_11",
+   "cat": "hundert",
+   "title": "Banktresore",
+   "subtitle": "8 von 8 nötig",
+   "text": "Gepanzerten Geldtransportern folgen, um reinzukommen (späte Freischaltung).",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 8,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_12",
+   "cat": "hundert",
+   "title": "$200.000 Fahrzeuge verhehlt",
+   "subtitle": "abhaken",
+   "text": "Autos bei Moses und Pay 'n' Spray abgeben; Randys Wunschliste zahlt gut.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_13",
+   "cat": "hundert",
+   "title": "Kenton-Sets",
+   "subtitle": "5 von 7 nötig",
+   "text": "Beliebige 5 Tauch-Schatz-Sets.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 5,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_14",
+   "cat": "hundert",
+   "title": "Sammelkarten-Sets",
+   "subtitle": "15 von 18 nötig",
+   "text": "15 Sets komplett.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 15,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_15",
+   "cat": "hundert",
+   "title": "WAiNK-Orte",
+   "subtitle": "100 nötig",
+   "text": "Landmarks, Skulpturen usw. mit dem Handy scannen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 100,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_16",
+   "cat": "hundert",
+   "title": "Unterwasser-Fundstücke",
+   "subtitle": "33 von 33 nötig",
+   "text": "Alle Wracks aus Kentons Questreihe.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 33,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_17",
+   "cat": "hundert",
+   "title": "Magazine, Bücher & Comics",
+   "subtitle": "30 von 34 nötig",
+   "text": "Büchertausch zählt mit.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 30,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_18",
+   "cat": "hundert",
+   "title": "Meditationen",
+   "subtitle": "15 von 18 nötig",
+   "text": "Jason und Lucia zählen getrennt.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 15,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_19",
+   "cat": "hundert",
+   "title": "Kokain-Flamingos",
+   "subtitle": "100 von 125 nötig",
+   "text": "Flamingos mit schwarz-weißem Schnabel abschießen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 100,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_20",
+   "cat": "hundert",
+   "title": "Besondere Playlists",
+   "subtitle": "2 von 2 nötig",
+   "text": "Beide Poster scannen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_21",
+   "cat": "hundert",
+   "title": "Entdeckte Styles",
+   "subtitle": "70 von 79 nötig",
+   "text": "Tattoos, Uhren und andere Styles.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 70,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_22",
+   "cat": "hundert",
+   "title": "Einzigartige Rennen gewonnen",
+   "subtitle": "30 von 40 nötig",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 30,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_23",
+   "cat": "hundert",
+   "title": "Renn-Challenge-Gold",
+   "subtitle": "10 von 13 nötig",
+   "text": "Die leichtesten aussuchen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 10,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_24",
+   "cat": "hundert",
+   "title": "Schießstand-Gold",
+   "subtitle": "42 von 42 nötig",
+   "text": "Beide Schießstände, vorher Waiver-Pass kaufen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 42,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_25",
+   "cat": "hundert",
+   "title": "Videospiele gespielt",
+   "subtitle": "4 von 4 nötig",
+   "text": "Starten und beenden reicht. Eins gibt es nur an Arcade-Automaten.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 4,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_26",
+   "cat": "hundert",
+   "title": "Billard-Gegner",
+   "subtitle": "5 von 7 nötig",
+   "text": "In Bars und Cafés.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 5,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_27",
+   "cat": "hundert",
+   "title": "Minigolf-Plätze",
+   "subtitle": "2 von 3 nötig",
+   "text": "",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 2,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_28",
+   "cat": "hundert",
+   "title": "Basketballkörbe",
+   "subtitle": "90 von 100 nötig",
+   "text": "90 verschiedene Körbe, nicht alle am selben Platz.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 90,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_29",
+   "cat": "hundert",
+   "title": "Drohnen-Zeitrennen",
+   "subtitle": "42 von 42 nötig",
+   "text": "Bei den ersten beiden Rennen pro Ort reicht die Par-Zeit.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 42,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_30",
+   "cat": "hundert",
+   "title": "Stunts",
+   "subtitle": "300 von 397 nötig",
+   "text": "Unter Brücken durchfliegen geht am schnellsten.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 300,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_31",
+   "cat": "hundert",
+   "title": "Challenges",
+   "subtitle": "70 von 80 nötig",
+   "text": "Am Ende machen und die schwersten auslassen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 70,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_32",
+   "cat": "hundert",
+   "title": "Brets Target Decks",
+   "subtitle": "15 von 15 nötig",
+   "text": "Nur mit Jason, Jagen nötig.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 15,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_33",
+   "cat": "hundert",
+   "title": "Basis-Fahrzeuge gescannt",
+   "subtitle": "200 von 277 nötig",
+   "text": "Mit WAiNK beim Herumfahren scannen – früh anfangen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 200,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_34",
+   "cat": "hundert",
+   "title": "Standardwaffen",
+   "subtitle": "50 von 66 nötig",
+   "text": "Kaufen oder Gegnern abnehmen; einmal halten reicht.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 50,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "h_35",
+   "cat": "hundert",
+   "title": "Tiere studiert",
+   "subtitle": "100 von 255 nötig",
+   "text": "Mit dem Fernglas; jede Hunde- und Katzenrasse zählt einzeln.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 100,
+   "tags": [
+    "100%"
+   ]
+  },
+  {
+   "id": "u_overview",
+   "cat": "ultimate",
+   "title": "Was ist drin?",
+   "subtitle": "Ultimate Edition ($99,99) vs. Standard ($79,99)",
+   "text": "Die Boni sind über die ganze Story verteilt und tauchen Kapitel für Kapitel auf:\n• Classic Car Collection: Questreihe für Wyman – verlassene Klassiker und Projektautos finden und restaurieren, mit exklusiven Fahrzeugen.\n• Ganado Retro Build: exklusiver Umbau für Jasons Vapid Ganado.\n• Personalisierte Varianten von Jasons Girardi-ES9- und Lucias Klose-K17-Pistole.\n• Vice City Style: exklusive Outfits, Tattoos und Accessoires.\n• Goodtime Gear: Kleidung im Stil von Macca the Gator.\n• Läden in Stockyard: Stock 305 (Streetwear), Electric Fang Tattoo (über 50 Tattoos von FAILE), Sara's Unisex Salon.\n• PTT Youngin$ Compound mit eigenen Aufträgen.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": false,
+   "total": 0,
+   "tags": [
+    "ultimate"
+   ]
+  },
+  {
+   "id": "u_preorder",
+   "cat": "ultimate",
+   "title": "Vorbesteller-Bonus",
+   "subtitle": "Beide Editionen",
+   "text": "Vintage Vice City Pack und ein '55 Vapid Stanier.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "bonus"
+   ]
+  },
+  {
+   "id": "u_wyman",
+   "cat": "ultimate",
+   "title": "Wyman-Questreihe",
+   "subtitle": "Start nach dem Dominator Buggy",
+   "text": "Nach dem '67 Vapid Dominator Buggy schreibt Wyman dir. Die Aufträge findest du unter Karte › Erkundung › Find Cars for Wyman. 5 Wyman-Autos insgesamt.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "quest"
+   ]
+  },
+  {
+   "id": "u_style",
+   "cat": "ultimate",
+   "title": "Vice City Style abholen",
+   "subtitle": "Kapitel 4",
+   "text": "Das Style-Paket liegt ab Kapitel 4 im Kleiderschrank.",
+   "spoiler": "",
+   "hideTitle": false,
+   "checkable": true,
+   "total": 0,
+   "tags": [
+    "kleidung"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,702 @@
+package de.marween.gta6wiki
+
+import android.app.Activity
+import android.app.AlertDialog
+import android.content.Context
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.graphics.Typeface
+import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.RippleDrawable
+import android.os.Bundle
+import android.text.Editable
+import android.text.InputType
+import android.text.TextWatcher
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.widget.Button
+import android.widget.CheckBox
+import android.widget.EditText
+import android.widget.LinearLayout
+import android.widget.ScrollView
+import android.widget.TextView
+import android.widget.Toast
+
+fun Context.dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
+
+/** Farben im Vice-City-Look */
+object C {
+    val BG = Color.parseColor("#120A1F")
+    val CARD = Color.parseColor("#1F1433")
+    val CARD2 = Color.parseColor("#2A1B45")
+    val PINK = Color.parseColor("#FF3FA4")
+    val PINK_DARK = Color.parseColor("#8E1F5C")
+    val ORANGE = Color.parseColor("#FF9A3C")
+    val TEAL = Color.parseColor("#3FE0D0")
+    val GREEN = Color.parseColor("#4CE68A")
+    val TEXT = Color.parseColor("#F5ECFF")
+    val DIM = Color.parseColor("#A897C2")
+}
+
+class MainActivity : Activity() {
+
+    private lateinit var store: Store
+    private lateinit var data: WikiData
+
+    /** Ein Bildschirm: Schlüssel (für Scroll-Position) + Bau-Funktion */
+    private class Screen(val key: String, val render: () -> View)
+
+    private val stack = ArrayList<Screen>()
+    private val scrollPos = HashMap<String, Int>()
+    private var currentScroll: ScrollView? = null
+
+    private var homeQuery = ""
+    private val catFilter = HashMap<String, String>()
+    private var onlyOpen = false
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        store = Store(this)
+        data = Repo.load(this)
+        push(Screen("home") { homeView() })
+
+        // einmal am Tag still nach neuen Inhalten schauen
+        if (System.currentTimeMillis() - store.lastUpdateCheck > 24L * 60 * 60 * 1000) {
+            runUpdate(silent = true)
+        }
+    }
+
+    // ------------------------------------------------------------------
+    // Navigation
+    // ------------------------------------------------------------------
+
+    private fun push(s: Screen) {
+        stack.lastOrNull()?.let { saveScroll(it.key) }
+        stack.add(s)
+        show()
+    }
+
+    private fun saveScroll(key: String) {
+        currentScroll?.let { scrollPos[key] = it.scrollY }
+    }
+
+    private fun show() {
+        val s = stack.last()
+        setContentView(s.render())
+        val y = scrollPos[s.key] ?: 0
+        val sv = currentScroll
+        sv?.post { sv.scrollTo(0, y) }
+    }
+
+    /** Aktuellen Bildschirm neu zeichnen (Scroll-Position bleibt) */
+    private fun refresh() {
+        stack.lastOrNull()?.let { saveScroll(it.key) }
+        show()
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onBackPressed() {
+        if (stack.size > 1) {
+            scrollPos.remove(stack.last().key)
+            stack.removeAt(stack.size - 1)
+            show()
+        } else {
+            @Suppress("DEPRECATION")
+            super.onBackPressed()
+        }
+    }
+
+    private fun openCategory(cat: Category) = push(Screen("cat_${cat.id}") { categoryView(cat) })
+
+    private fun openEntry(e: Entry) = push(Screen("entry_${e.id}") { entryView(e) })
+
+    // ------------------------------------------------------------------
+    // Daten-Hilfen
+    // ------------------------------------------------------------------
+
+    private fun entriesOf(catId: String): List<Entry> =
+        data.entries.filter { it.cat == catId } + store.ownEntries().filter { it.cat == catId }
+
+    private fun allEntries(): List<Entry> = data.entries + store.ownEntries()
+
+    private fun categoryOf(e: Entry): Category? = data.categories.firstOrNull { it.id == e.cat }
+
+    /** In jeder Kategorie bleibt der Titel der nächsten offenen verdeckten Mission sichtbar. */
+    private fun nextVisibleIds(): Set<String> {
+        val out = HashSet<String>()
+        for (c in data.categories) {
+            entriesOf(c.id).firstOrNull { it.hideTitle && !store.isDone(it) }?.let { out.add(it.id) }
+        }
+        return out
+    }
+
+    private fun isHidden(e: Entry, next: Set<String>): Boolean =
+        e.hideTitle && !store.showSpoilers && !store.isRevealed(e.id) &&
+            !store.isDone(e) && e.id !in next
+
+    private fun matches(e: Entry, q: String, hidden: Boolean): Boolean {
+        if (hidden) return e.subtitle.lowercase().contains(q)
+        val spoilerOk = store.showSpoilers || store.isRevealed("sp_" + e.id)
+        return e.title.lowercase().contains(q) ||
+            e.subtitle.lowercase().contains(q) ||
+            e.text.lowercase().contains(q) ||
+            e.tags.any { it.lowercase().contains(q) } ||
+            store.note(e.id).lowercase().contains(q) ||
+            (spoilerOk && e.spoiler.lowercase().contains(q))
+    }
+
+    // ------------------------------------------------------------------
+    // Bausteine
+    // ------------------------------------------------------------------
+
+    private fun tv(text: CharSequence, size: Float = 15f, color: Int = C.TEXT, bold: Boolean = false) =
+        TextView(this).apply {
+            this.text = text
+            textSize = size
+            setTextColor(color)
+            if (bold) setTypeface(typeface, Typeface.BOLD)
+            setLineSpacing(0f, 1.15f)
+        }
+
+    private fun rounded(color: Int, radius: Int = 14): GradientDrawable =
+        GradientDrawable().apply {
+            setColor(color)
+            cornerRadius = dp(radius).toFloat()
+        }
+
+    private fun clickableBg(color: Int, radius: Int = 14) =
+        RippleDrawable(ColorStateList.valueOf(Color.argb(70, 255, 63, 164)), rounded(color, radius), null)
+
+    private fun vbox() = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+
+    private fun LinearLayout.addV(v: View, top: Int = 0, bottom: Int = 8, side: Int = 12) {
+        val lp = LinearLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT
+        )
+        lp.setMargins(dp(side), dp(top), dp(side), dp(bottom))
+        addView(v, lp)
+    }
+
+    private fun card(): LinearLayout = vbox().apply {
+        setPadding(dp(14), dp(12), dp(14), dp(12))
+        background = rounded(C.CARD)
+    }
+
+    private fun button(label: String, color: Int = C.CARD2, onClick: () -> Unit) =
+        Button(this).apply {
+            text = label
+            isAllCaps = false
+            textSize = 15f
+            setTextColor(C.TEXT)
+            background = clickableBg(color, 12)
+            setPadding(dp(12), dp(10), dp(12), dp(10))
+            stateListAnimator = null
+            setOnClickListener { onClick() }
+        }
+
+    private fun editText(hint: String, value: String, multi: Boolean = false) = EditText(this).apply {
+        this.hint = hint
+        setText(value)
+        setTextColor(C.TEXT)
+        setHintTextColor(C.DIM)
+        textSize = 15f
+        background = rounded(C.CARD2, 12)
+        setPadding(dp(14), dp(10), dp(14), dp(10))
+        if (multi) {
+            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_MULTI_LINE or
+                InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+            minLines = 3
+            gravity = Gravity.TOP or Gravity.START
+        } else {
+            setSingleLine(true)
+        }
+    }
+
+    private fun watcher(f: (String) -> Unit) = object : TextWatcher {
+        override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
+        override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
+        override fun afterTextChanged(s: Editable?) = f(s?.toString() ?: "")
+    }
+
+    /** Farbiger Fortschrittsbalken */
+    private fun progressBar(done: Int, total: Int): View {
+        val bar = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            background = rounded(C.CARD2, 6)
+            clipToOutline = true
+        }
+        val filled = View(this).apply {
+            background = GradientDrawable(
+                GradientDrawable.Orientation.LEFT_RIGHT, intArrayOf(C.PINK, C.ORANGE)
+            ).apply { cornerRadius = dp(6).toFloat() }
+        }
+        val d = done.coerceIn(0, total)
+        bar.addView(filled, LinearLayout.LayoutParams(0, dp(8), d.toFloat()))
+        bar.addView(View(this), LinearLayout.LayoutParams(0, dp(8), (total - d).toFloat()))
+        if (total == 0) bar.visibility = View.GONE
+        return bar
+    }
+
+    private fun header(title: String, sub: String?, back: Boolean): View {
+        val box = vbox().apply {
+            setPadding(dp(16), dp(18), dp(16), dp(16))
+            background = GradientDrawable(
+                GradientDrawable.Orientation.TL_BR,
+                intArrayOf(C.PINK_DARK, C.PINK, C.ORANGE)
+            )
+        }
+        if (back) {
+            box.addView(tv("←  Zurück", 14f, Color.WHITE).apply {
+                setPadding(0, 0, 0, dp(8))
+                setOnClickListener { onBackPressed() }
+            })
+        }
+        box.addView(tv(title, 24f, Color.WHITE, true))
+        if (!sub.isNullOrBlank()) {
+            box.addView(tv(sub, 13f, Color.argb(230, 255, 255, 255)).apply {
+                setPadding(0, dp(4), 0, 0)
+            })
+        }
+        return box
+    }
+
+    /** Seite mit Kopf und scrollbarem Inhalt */
+    private fun page(head: View, build: (LinearLayout) -> Unit): View {
+        val content = vbox().apply { setPadding(0, 0, 0, dp(24)) }
+        content.addView(head)
+        content.addView(View(this), LinearLayout.LayoutParams(1, dp(12)))
+        build(content)
+        val sv = ScrollView(this).apply {
+            setBackgroundColor(C.BG)
+            isFillViewport = true
+            addView(content)
+        }
+        currentScroll = sv
+        return sv
+    }
+
+    // ------------------------------------------------------------------
+    // Startseite
+    // ------------------------------------------------------------------
+
+    private fun homeView(): View = page(
+        header("GTA 6 Wiki", "Dein Leonida-Nachschlagewerk · Stand ${data.updated}", false)
+    ) { content ->
+        val search = editText("🔍  Alles durchsuchen …", homeQuery)
+        content.addV(search)
+        val body = vbox()
+        content.addV(body, 4, 0, 0)
+
+        fun fill() {
+            body.removeAllViews()
+            val q = homeQuery.trim().lowercase()
+            if (q.length >= 2) fillResults(body, q) else fillCategories(body)
+        }
+        search.addTextChangedListener(watcher { homeQuery = it; fill() })
+        fill()
+
+        content.addV(View(this), 8, 0)
+        content.addV(button("⟳  Inhalte aus dem Netz aktualisieren") { runUpdate(silent = false) })
+        content.addV(
+            button(if (store.showSpoilers) "👁  Spoiler: immer anzeigen" else "🙈  Spoiler: verdeckt") {
+                store.showSpoilers = !store.showSpoilers
+                refresh()
+            }
+        )
+        content.addV(button("↺  Fortschritt zurücksetzen") { confirmReset() })
+        content.addV(
+            tv(
+                "Inoffizielles Fan-Projekt, nicht mit Rockstar Games verbunden. " +
+                    "Infos aus Spiele-Guides, in eigenen Worten zusammengefasst – " +
+                    "kurz nach Release kann sich noch einiges ändern.\n\n© marween",
+                12f, C.DIM
+            ).apply { gravity = Gravity.CENTER },
+            12, 0
+        )
+    }
+
+    private fun fillCategories(body: LinearLayout) {
+        for (c in data.categories) {
+            val es = entriesOf(c.id)
+            val tracked = es.filter { it.trackable }
+            val done = tracked.count { store.isDone(it) }
+
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.CENTER_VERTICAL
+                setPadding(dp(14), dp(14), dp(14), dp(14))
+                background = clickableBg(C.CARD)
+                setOnClickListener { openCategory(c) }
+            }
+            row.addView(tv(c.icon, 26f).apply { setPadding(0, 0, dp(14), 0) })
+            val col = vbox()
+            col.addView(tv(c.title, 17f, C.TEXT, true))
+            col.addView(tv(c.description, 12.5f, C.DIM).apply { maxLines = 2 })
+            if (tracked.isNotEmpty()) {
+                col.addView(tv("$done / ${tracked.size} erledigt", 12f, C.TEAL).apply {
+                    setPadding(0, dp(6), 0, dp(4))
+                })
+                col.addView(progressBar(done, tracked.size))
+            }
+            row.addView(col, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+            row.addView(tv("›", 26f, C.PINK).apply { setPadding(dp(10), 0, 0, 0) })
+            body.addV(row, 0, 8)
+        }
+    }
+
+    private fun fillResults(body: LinearLayout, q: String) {
+        val next = nextVisibleIds()
+        val hits = allEntries().filter { matches(it, q, isHidden(it, next)) }
+        if (hits.isEmpty()) {
+            body.addV(tv("Nichts gefunden für „$q“.", 14f, C.DIM), 8)
+            return
+        }
+        body.addV(tv("${hits.size} Treffer", 13f, C.DIM), 4, 6)
+        for (e in hits.take(150)) {
+            body.addV(entryRow(e, isHidden(e, next), showCat = true), 0, 6)
+        }
+    }
+
+    // ------------------------------------------------------------------
+    // Kategorie-Liste
+    // ------------------------------------------------------------------
+
+    private fun categoryView(cat: Category): View = page(
+        header("${cat.icon}  ${cat.title}", cat.description, true)
+    ) { content ->
+        val entries = entriesOf(cat.id)
+        val tracked = entries.count { it.trackable }
+
+        val progressBox = vbox()
+        fun fillProgress() {
+            progressBox.removeAllViews()
+            if (tracked == 0) return
+            val done = entries.count { it.trackable && store.isDone(it) }
+            val pct = if (tracked > 0) done * 100 / tracked else 0
+            progressBox.addView(tv("$done von $tracked erledigt · $pct %", 14f, C.TEAL, true).apply {
+                setPadding(0, 0, 0, dp(6))
+            })
+            progressBox.addView(progressBar(done, tracked))
+        }
+        fillProgress()
+        content.addV(progressBox, 0, 12)
+
+        val filter = editText("In „${cat.title}“ suchen …", catFilter[cat.id] ?: "")
+        content.addV(filter)
+
+        if (tracked > 0) {
+            content.addV(
+                button(if (onlyOpen) "☑  Nur offene anzeigen: AN" else "☐  Nur offene anzeigen: AUS") {
+                    onlyOpen = !onlyOpen
+                    refresh()
+                }
+            )
+        }
+
+        val list = vbox()
+        content.addV(list, 4, 0, 0)
+
+        fun fill() {
+            list.removeAllViews()
+            val q = (catFilter[cat.id] ?: "").trim().lowercase()
+            val next = nextVisibleIds()
+            var shown = 0
+            for (e in entries) {
+                if (onlyOpen && e.trackable && store.isDone(e)) continue
+                val hidden = isHidden(e, next)
+                if (q.isNotEmpty() && !matches(e, q, hidden)) continue
+                list.addV(entryRow(e, hidden, showCat = false) { fillProgress(); fill() }, 0, 6)
+                shown++
+            }
+            if (shown == 0) list.addV(tv("Keine Einträge.", 14f, C.DIM), 8)
+        }
+        filter.addTextChangedListener(watcher { catFilter[cat.id] = it; fill() })
+        fill()
+
+        content.addV(View(this), 6, 0)
+        content.addV(button("＋  Eigenen Eintrag hinzufügen", C.PINK_DARK) { addOwnDialog(cat) })
+    }
+
+    /** Eine Zeile in einer Liste */
+    private fun entryRow(e: Entry, hidden: Boolean, showCat: Boolean, onChange: (() -> Unit)? = null): View {
+        val row = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(10), dp(10), dp(12), dp(10))
+            background = clickableBg(if (e.own) C.CARD2 else C.CARD)
+        }
+
+        if (e.total > 0) {
+            val n = store.count(e.id)
+            val done = n >= e.total
+            row.addView(tv("$n/${e.total}", 12f, if (done) C.GREEN else C.ORANGE, true).apply {
+                gravity = Gravity.CENTER
+                minWidth = dp(54)
+                setPadding(dp(2), dp(4), dp(8), dp(4))
+            })
+        } else if (e.checkable) {
+            val cb = CheckBox(this).apply {
+                isChecked = store.isChecked(e.id)
+                buttonTintList = ColorStateList.valueOf(C.PINK)
+                setOnCheckedChangeListener { _, v ->
+                    store.setChecked(e.id, v)
+                    onChange?.invoke()
+                }
+            }
+            row.addView(cb)
+        } else {
+            row.addView(tv("ℹ", 18f, C.TEAL).apply {
+                gravity = Gravity.CENTER
+                minWidth = dp(40)
+            })
+        }
+
+        val col = vbox()
+        if (hidden) {
+            col.addView(tv("🔒  Spoiler – antippen zum Aufdecken", 15f, C.DIM, true))
+        } else {
+            col.addView(tv(e.title, 15.5f, if (store.isDone(e)) C.DIM else C.TEXT, true))
+        }
+        val subParts = ArrayList<String>()
+        if (showCat) categoryOf(e)?.let { subParts.add("${it.icon} ${it.title}") }
+        if (e.subtitle.isNotBlank()) subParts.add(e.subtitle)
+        if (store.note(e.id).isNotBlank()) subParts.add("📝")
+        if (subParts.isNotEmpty()) col.addView(tv(subParts.joinToString(" · "), 12.5f, C.DIM))
+        row.addView(col, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        row.addView(tv("›", 22f, C.PINK).apply { setPadding(dp(8), 0, 0, 0) })
+
+        row.setOnClickListener {
+            if (hidden) {
+                AlertDialog.Builder(this, android.R.style.Theme_Material_Dialog_Alert)
+                    .setTitle("Spoiler aufdecken?")
+                    .setMessage("Der Titel verrät etwas über die Story. Trotzdem anzeigen?")
+                    .setPositiveButton("Anzeigen") { _, _ ->
+                        store.setRevealed(e.id)
+                        openEntry(e)
+                    }
+                    .setNegativeButton("Lieber nicht", null)
+                    .show()
+            } else {
+                openEntry(e)
+            }
+        }
+        if (e.own) {
+            row.setOnLongClickListener { confirmDeleteOwn(e); true }
+        }
+        return row
+    }
+
+    // ------------------------------------------------------------------
+    // Detailseite
+    // ------------------------------------------------------------------
+
+    private fun entryView(e: Entry): View {
+        val cat = categoryOf(e)
+        val sub = listOfNotNull(
+            cat?.let { "${it.icon} ${it.title}" },
+            e.subtitle.ifBlank { null }
+        ).joinToString(" · ")
+
+        return page(header(e.title, sub, true)) { content ->
+            if (e.tags.isNotEmpty()) {
+                content.addV(tv(e.tags.joinToString("   ") { "#$it" }, 13f, C.TEAL), 0, 8)
+            }
+
+            // Fortschritt
+            if (e.total > 0) {
+                val box = card()
+                box.addView(tv("Fortschritt", 13f, C.DIM, true))
+                val row = LinearLayout(this).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    gravity = Gravity.CENTER_VERTICAL
+                    setPadding(0, dp(8), 0, dp(4))
+                }
+                val value = tv("", 22f, C.TEXT, true).apply {
+                    gravity = Gravity.CENTER
+                    background = clickableBg(C.CARD2, 10)
+                    setPadding(dp(8), dp(8), dp(8), dp(8))
+                }
+                val status = tv("", 13f, C.GREEN)
+                fun update() {
+                    val n = store.count(e.id)
+                    value.text = "$n / ${e.total}"
+                    value.setTextColor(if (n >= e.total) C.GREEN else C.TEXT)
+                    status.text = if (n >= e.total) "✓ Ziel erreicht" else "noch ${e.total - n}"
+                    status.setTextColor(if (n >= e.total) C.GREEN else C.DIM)
+                }
+                val minus = button("−", C.CARD2) {
+                    store.setCount(e.id, store.count(e.id) - 1); update()
+                }
+                val plus = button("+", C.PINK_DARK) {
+                    store.setCount(e.id, (store.count(e.id) + 1).coerceAtMost(e.total)); update()
+                }
+                value.setOnClickListener { numberDialog(e) { update() } }
+                row.addView(minus, LinearLayout.LayoutParams(dp(64), dp(52)))
+                row.addView(value, LinearLayout.LayoutParams(0, dp(52), 1f).apply {
+                    setMargins(dp(10), 0, dp(10), 0)
+                })
+                row.addView(plus, LinearLayout.LayoutParams(dp(64), dp(52)))
+                box.addView(row)
+                box.addView(status)
+                box.addView(tv("Tipp: Zahl antippen zum direkten Eintippen.", 11.5f, C.DIM))
+                update()
+                content.addV(box)
+            } else if (e.checkable) {
+                val box = card()
+                box.addView(CheckBox(this).apply {
+                    text = "Erledigt"
+                    textSize = 16f
+                    setTextColor(C.TEXT)
+                    buttonTintList = ColorStateList.valueOf(C.PINK)
+                    isChecked = store.isChecked(e.id)
+                    setOnCheckedChangeListener { _, v -> store.setChecked(e.id, v) }
+                })
+                content.addV(box)
+            }
+
+            // Text
+            if (e.text.isNotBlank()) {
+                val box = card()
+                box.addView(tv(e.text, 15.5f))
+                content.addV(box)
+            }
+
+            // Spoiler
+            if (e.spoiler.isNotBlank()) {
+                val box = card().apply { background = rounded(Color.parseColor("#2E1A1A")) }
+                if (store.showSpoilers || store.isRevealed("sp_" + e.id)) {
+                    box.addView(tv("⚠  Spoiler", 13f, C.ORANGE, true).apply { setPadding(0, 0, 0, dp(4)) })
+                    box.addView(tv(e.spoiler, 15.5f))
+                } else {
+                    box.addView(tv("Hier steht etwas, das die Story verrät.", 13.5f, C.DIM))
+                    box.addView(button("⚠  Spoiler anzeigen", C.CARD2) {
+                        store.setRevealed("sp_" + e.id)
+                        refresh()
+                    }.apply { }, LinearLayout.LayoutParams(
+                        ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT
+                    ).apply { topMargin = dp(8) })
+                }
+                content.addV(box)
+            }
+
+            // Notizen
+            content.addV(tv("📝  Meine Notizen", 14f, C.PINK, true), 8, 6)
+            val notes = editText("Eigene Notizen, Fundorte, Tipps …", store.note(e.id), multi = true)
+            notes.addTextChangedListener(watcher { store.setNote(e.id, it) })
+            content.addV(notes)
+
+            if (e.own) {
+                content.addV(View(this), 8, 0)
+                content.addV(button("🗑  Eintrag löschen", C.PINK_DARK) { confirmDeleteOwn(e) })
+            }
+        }
+    }
+
+    // ------------------------------------------------------------------
+    // Dialoge
+    // ------------------------------------------------------------------
+
+    private fun numberDialog(e: Entry, done: () -> Unit) {
+        val input = EditText(this).apply {
+            inputType = InputType.TYPE_CLASS_NUMBER
+            setText(store.count(e.id).toString())
+            setSelectAllOnFocus(true)
+        }
+        val wrap = vbox().apply { setPadding(dp(20), dp(8), dp(20), 0); addView(input) }
+        AlertDialog.Builder(this, android.R.style.Theme_Material_Dialog_Alert)
+            .setTitle("${e.title}: wie viele? (max. ${e.total})")
+            .setView(wrap)
+            .setPositiveButton("OK") { _, _ ->
+                val n = input.text.toString().toIntOrNull() ?: 0
+                store.setCount(e.id, n.coerceIn(0, e.total))
+                done()
+            }
+            .setNegativeButton("Abbrechen", null)
+            .show()
+    }
+
+    private fun addOwnDialog(cat: Category) {
+        val title = EditText(this).apply { hint = "Titel (z. B. Fundort, Mission, Tipp)" }
+        val text = EditText(this).apply {
+            hint = "Beschreibung"
+            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_MULTI_LINE or
+                InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+            minLines = 3
+        }
+        val wrap = vbox().apply {
+            setPadding(dp(20), dp(8), dp(20), 0)
+            addView(title)
+            addView(text)
+        }
+        AlertDialog.Builder(this, android.R.style.Theme_Material_Dialog_Alert)
+            .setTitle("Eigener Eintrag in „${cat.title}“")
+            .setView(wrap)
+            .setPositiveButton("Speichern") { _, _ ->
+                val t = title.text.toString().trim()
+                if (t.isEmpty()) {
+                    Toast.makeText(this, "Bitte einen Titel eingeben", Toast.LENGTH_SHORT).show()
+                } else {
+                    store.addOwn(cat.id, t, text.text.toString().trim())
+                    refresh()
+                }
+            }
+            .setNegativeButton("Abbrechen", null)
+            .show()
+    }
+
+    private fun confirmDeleteOwn(e: Entry) {
+        AlertDialog.Builder(this, android.R.style.Theme_Material_Dialog_Alert)
+            .setTitle("„${e.title}“ löschen?")
+            .setMessage("Der eigene Eintrag und seine Notizen werden entfernt.")
+            .setPositiveButton("Löschen") { _, _ ->
+                store.deleteOwn(e.id)
+                if (stack.last().key == "entry_${e.id}") onBackPressed() else refresh()
+            }
+            .setNegativeButton("Abbrechen", null)
+            .show()
+    }
+
+    private fun confirmReset() {
+        AlertDialog.Builder(this, android.R.style.Theme_Material_Dialog_Alert)
+            .setTitle("Fortschritt zurücksetzen?")
+            .setMessage("Alle Haken, Zähler und aufgedeckten Spoiler werden gelöscht. Notizen und eigene Einträge bleiben erhalten.")
+            .setPositiveButton("Zurücksetzen") { _, _ ->
+                store.resetProgress()
+                refresh()
+            }
+            .setNegativeButton("Abbrechen", null)
+            .show()
+    }
+
+    // ------------------------------------------------------------------
+    // Online-Update
+    // ------------------------------------------------------------------
+
+    private fun runUpdate(silent: Boolean) {
+        if (!silent) Toast.makeText(this, "Suche nach neuen Inhalten …", Toast.LENGTH_SHORT).show()
+        Thread {
+            val result = try {
+                Repo.update(applicationContext)
+            } catch (ex: Exception) {
+                Pair(false, "Keine Verbindung zum Update-Server")
+            }
+            runOnUiThread {
+                if (isFinishing || isDestroyed) return@runOnUiThread
+                if (!result.second.startsWith("Keine Verbindung")) {
+                    store.lastUpdateCheck = System.currentTimeMillis()
+                }
+                if (result.first) {
+                    data = Repo.load(this)
+                    // Bildschirme mit alten Einträgen verwerfen, Startseite neu zeigen
+                    while (stack.size > 1) stack.removeAt(stack.size - 1)
+                    scrollPos.clear()
+                    show()
+                }
+                if (!silent || result.first) {
+                    Toast.makeText(this, result.second, Toast.LENGTH_LONG).show()
+                }
+            }
+        }.start()
+    }
+}
