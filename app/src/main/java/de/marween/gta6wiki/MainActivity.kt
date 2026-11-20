@@ -3,6 +3,12 @@ package de.marween.gta6wiki
 import android.app.Activity
 import android.app.AlertDialog
 import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.widget.HorizontalScrollView
+import android.widget.ImageView
+import java.io.File
+import java.net.URLEncoder
 import android.content.res.ColorStateList
 import android.graphics.Color
 import android.graphics.Typeface
@@ -55,16 +61,34 @@ class MainActivity : Activity() {
     private val catFilter = HashMap<String, String>()
     private var onlyOpen = false
 
+    /** Für welchen Eintrag gerade ein Screenshot ausgewählt wird */
+    private var pendingShotId: String? = null
+
+    companion object {
+        private const val REQ_SHOT = 41
+        const val MAP_URL = "https://www.gtabase.com/gta-6/map/"
+        /** In diesen Bereichen gibt es den Knopf „Bilder im Netz ansehen“ */
+        private val IMAGE_CATS = setOf("figuren", "regionen", "fundorte", "sammeln", "aktiv", "ultimate")
+        /** In diesen Bereichen gibt es den Link zur interaktiven Karte */
+        private val MAP_CATS = setOf("regionen", "fundorte", "sammeln", "aktiv")
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         store = Store(this)
         data = Repo.load(this)
+        pendingShotId = savedInstanceState?.getString("pendingShot")
         push(Screen("home") { homeView() })
 
         // einmal am Tag still nach neuen Inhalten schauen
         if (System.currentTimeMillis() - store.lastUpdateCheck > 24L * 60 * 60 * 1000) {
             runUpdate(silent = true)
         }
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        super.onSaveInstanceState(outState)
+        pendingShotId?.let { outState.putString("pendingShot", it) }
     }
 
     // ------------------------------------------------------------------
@@ -110,6 +134,24 @@ class MainActivity : Activity() {
     private fun openCategory(cat: Category) = push(Screen("cat_${cat.id}") { categoryView(cat) })
 
     private fun openEntry(e: Entry) = push(Screen("entry_${e.id}") { entryView(e) })
+
+    private fun openMap() = push(Screen("map") { mapView() })
+
+    private fun openById(id: String) {
+        allEntries().firstOrNull { it.id == id }?.let { openEntry(it) }
+    }
+
+    private fun openUrl(url: String) {
+        try {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+        } catch (_: Exception) {
+            Toast.makeText(this, "Kein Browser gefunden", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    private fun openImageSearch(query: String) {
+        openUrl("https://www.google.com/search?tbm=isch&q=" + URLEncoder.encode(query, "UTF-8"))
+    }
 
     // ------------------------------------------------------------------
     // Daten-Hilfen
@@ -285,6 +327,7 @@ class MainActivity : Activity() {
     ) { content ->
         val search = editText("🔍  Alles durchsuchen …", homeQuery)
         content.addV(search)
+        content.addV(button("🗺  Übersichtskarte von Leonida", C.PINK_DARK) { openMap() }, 4, 4)
         val body = vbox()
         content.addV(body, 4, 0, 0)
 
@@ -382,6 +425,17 @@ class MainActivity : Activity() {
         fillProgress()
         content.addV(progressBox, 0, 12)
 
+        if (cat.id == "regionen") {
+            content.addV(tv("Region antippen:", 13f, C.DIM), 0, 4)
+            content.addV(LeonidaMap(this) { openById(it) }.apply {
+                background = rounded(C.CARD)
+                clipToOutline = true
+            }, 0, 8)
+        }
+        if (cat.id in MAP_CATS) {
+            content.addV(button("🌐  Interaktive Karte mit allen Fundorten (GTABase)") { openUrl(MAP_URL) })
+        }
+
         val filter = editText("In „${cat.title}“ suchen …", catFilter[cat.id] ?: "")
         content.addV(filter)
 
@@ -462,6 +516,7 @@ class MainActivity : Activity() {
         if (showCat) categoryOf(e)?.let { subParts.add("${it.icon} ${it.title}") }
         if (e.subtitle.isNotBlank()) subParts.add(e.subtitle)
         if (store.note(e.id).isNotBlank()) subParts.add("📝")
+        Shots.count(this, e.id).let { if (it > 0) subParts.add("📷 $it") }
         if (subParts.isNotEmpty()) col.addView(tv(subParts.joinToString(" · "), 12.5f, C.DIM))
         row.addView(col, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         row.addView(tv("›", 22f, C.PINK).apply { setPadding(dp(8), 0, 0, 0) })
@@ -580,6 +635,18 @@ class MainActivity : Activity() {
                 content.addV(box)
             }
 
+            // Bilder im Netz / Karte
+            val hiddenNow = isHidden(e, nextVisibleIds())
+            if (!e.own && !hiddenNow && e.cat in IMAGE_CATS) {
+                content.addV(button("🖼  Bilder im Netz ansehen") { openImageSearch("GTA 6 " + e.title) })
+            }
+            if (e.cat in MAP_CATS) {
+                content.addV(button("🌐  Auf der interaktiven Karte suchen (GTABase)") { openUrl(MAP_URL) })
+            }
+
+            // eigene Screenshots
+            shotsSection(content, e.id)
+
             // Notizen
             content.addV(tv("📝  Meine Notizen", 14f, C.PINK, true), 8, 6)
             val notes = editText("Eigene Notizen, Fundorte, Tipps …", store.note(e.id), multi = true)
@@ -591,6 +658,120 @@ class MainActivity : Activity() {
                 content.addV(button("🗑  Eintrag löschen", C.PINK_DARK) { confirmDeleteOwn(e) })
             }
         }
+    }
+
+    // ------------------------------------------------------------------
+    // Übersichtskarte
+    // ------------------------------------------------------------------
+
+    private fun mapView(): View = page(
+        header("🗺  Leonida", "Schematische Übersicht – Region antippen für Details", true)
+    ) { content ->
+        content.addV(LeonidaMap(this) { openById(it) }.apply {
+            background = rounded(C.CARD)
+            clipToOutline = true
+        })
+        content.addV(
+            tv("Eigene, vereinfachte Zeichnung zur Orientierung – nicht maßstabsgetreu. " +
+                "Für genaue Positionen die interaktive Karte nutzen oder eigene Screenshots der Spielkarte speichern.",
+                12.5f, C.DIM), 0, 10
+        )
+        content.addV(button("🌐  Interaktive Karte mit allen Fundorten (GTABase)") { openUrl(MAP_URL) })
+        content.addV(button("🖼  Bilder der Spielkarte im Netz ansehen") { openImageSearch("GTA 6 Leonida map") })
+        shotsSection(content, "karte", "📷  Meine Karten-Screenshots")
+    }
+
+    // ------------------------------------------------------------------
+    // Screenshots
+    // ------------------------------------------------------------------
+
+    private fun shotsSection(content: LinearLayout, id: String, title: String = "📷  Meine Screenshots") {
+        content.addV(tv(title, 14f, C.PINK, true), 8, 6)
+        val files = Shots.list(this, id)
+        if (files.isNotEmpty()) {
+            val strip = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+            for (f in files) {
+                val iv = ImageView(this).apply {
+                    scaleType = ImageView.ScaleType.CENTER_CROP
+                    setImageBitmap(Shots.thumb(f, 400))
+                    background = rounded(C.CARD2, 10)
+                    clipToOutline = true
+                    setOnClickListener { showImage(f) }
+                    setOnLongClickListener { confirmDeleteShot(f); true }
+                }
+                strip.addView(iv, LinearLayout.LayoutParams(dp(150), dp(100)).apply { rightMargin = dp(8) })
+            }
+            val hs = HorizontalScrollView(this).apply {
+                isHorizontalScrollBarEnabled = false
+                addView(strip)
+            }
+            content.addV(hs, 0, 4)
+            content.addV(tv("Antippen = groß ansehen · lange drücken = löschen", 11.5f, C.DIM), 0, 6)
+        }
+        content.addV(button("＋  Screenshot aus der Galerie hinzufügen") { pickShot(id) })
+    }
+
+    private fun pickShot(id: String) {
+        pendingShotId = id
+        val i = Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
+            addCategory(Intent.CATEGORY_OPENABLE)
+            type = "image/*"
+            putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
+        }
+        try {
+            @Suppress("DEPRECATION")
+            startActivityForResult(i, REQ_SHOT)
+        } catch (_: Exception) {
+            Toast.makeText(this, "Keine Galerie-App gefunden", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    override fun onActivityResult(requestCode: Int, resultCode: Int, result: Intent?) {
+        super.onActivityResult(requestCode, resultCode, result)
+        val id = pendingShotId
+        pendingShotId = null
+        if (requestCode != REQ_SHOT || resultCode != RESULT_OK || result == null || id == null) return
+        val uris = ArrayList<Uri>()
+        val clip = result.clipData
+        if (clip != null) {
+            for (k in 0 until clip.itemCount) uris.add(clip.getItemAt(k).uri)
+        } else {
+            result.data?.let { uris.add(it) }
+        }
+        Toast.makeText(this, "Speichere ${uris.size} Bild(er) …", Toast.LENGTH_SHORT).show()
+        Thread {
+            var ok = 0
+            for (u in uris) {
+                try { if (Shots.import(applicationContext, id, u)) ok++ } catch (_: Exception) { }
+            }
+            runOnUiThread {
+                if (isFinishing || isDestroyed) return@runOnUiThread
+                Toast.makeText(this, "$ok Screenshot(s) gespeichert", Toast.LENGTH_SHORT).show()
+                if (stack.isNotEmpty()) refresh()
+            }
+        }.start()
+    }
+
+    private fun showImage(f: File) {
+        val iv = ImageView(this).apply {
+            scaleType = ImageView.ScaleType.FIT_CENTER
+            adjustViewBounds = true
+            setBackgroundColor(Color.BLACK)
+            setImageBitmap(Shots.thumb(f, 1920))
+        }
+        val dlg = AlertDialog.Builder(this, android.R.style.Theme_Black_NoTitleBar_Fullscreen)
+            .setView(iv)
+            .create()
+        iv.setOnClickListener { dlg.dismiss() }
+        dlg.show()
+    }
+
+    private fun confirmDeleteShot(f: File) {
+        AlertDialog.Builder(this, android.R.style.Theme_Material_Dialog_Alert)
+            .setTitle("Screenshot löschen?")
+            .setPositiveButton("Löschen") { _, _ -> f.delete(); refresh() }
+            .setNegativeButton("Abbrechen", null)
+            .show()
     }
 
     // ------------------------------------------------------------------
@@ -651,6 +832,7 @@ class MainActivity : Activity() {
             .setMessage("Der eigene Eintrag und seine Notizen werden entfernt.")
             .setPositiveButton("Löschen") { _, _ ->
                 store.deleteOwn(e.id)
+                Shots.deleteAll(this, e.id)
                 if (stack.last().key == "entry_${e.id}") onBackPressed() else refresh()
             }
             .setNegativeButton("Abbrechen", null)
