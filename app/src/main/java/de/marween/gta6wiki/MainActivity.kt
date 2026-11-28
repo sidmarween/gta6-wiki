@@ -709,15 +709,12 @@ class MainActivity : Activity() {
     }
 
     private fun controlsView(): View = page(
-        header("🎮  Steuerung", "Tastenbelegung je Modus – Taste antippen zum Hervorheben", true)
+        header("🎮  Steuerung", "PS5-Tastenbelegung je Modus – Taste antippen zum Hervorheben", true)
     ) { content ->
-        val xbox = store.padXbox
+        val xbox = false
         val classic = store.padClassic
         val mode = Controls.modes.firstOrNull { it.id == store.padMode } ?: Controls.modes[0]
 
-        content.addV(segmented(listOf("PlayStation 5", "Xbox Series"), if (xbox) 1 else 0) {
-            store.padXbox = it == 1; refresh()
-        })
         content.addV(segmented(listOf("Standard", "Klassisch"), if (classic) 1 else 0) {
             store.padClassic = it == 1; refresh()
         })
@@ -768,15 +765,13 @@ class MainActivity : Activity() {
         content.addV(padCard, 0, 8, 6)
 
         val hasImg = Shots.count(this, PAD_IMG) > 0
-        if (!xbox) {
+        run {
             content.addV(button(if (hasImg) "🖼  Andere Controller-Grafik wählen" else "🖼  Eigene Controller-Grafik aus der Galerie") {
                 pickShot(PAD_IMG)
             })
             if (hasImg) content.addV(button("✖  Eigene Grafik entfernen (Zeichnung der App nutzen)") {
                 Shots.deleteAll(this, PAD_IMG); refresh()
             })
-        } else if (hasImg) {
-            content.addV(tv("Deine Controller-Grafik wird im PS5-Modus angezeigt.", 12f, C.DIM), 0, 6)
         }
 
         val detailCard = card()

@@ -8,7 +8,7 @@ Eigenes Nachschlagewerk für Grand Theft Auto VI als Android-App.
 - **Eigene Notizen** zu jedem Eintrag und **eigene Einträge** (lange drücken zum Löschen)
 - **Übersichtskarte** von Leonida (eigene Zeichnung, Region antippen), Link zur interaktiven Karte von GTABase
 - **Bilder im Netz ansehen** bei Charakteren, Regionen und Fundorten (öffnet die Bildersuche)
-- **Steuerung:** Controller-Grafik mit Beschriftung jeder Taste für alle Modi (zu Fuß, Zielen, Nahkampf, Fahrzeug, Flugzeug, Fahrrad, Schwimmen, Fallschirm, Handy), PS5 / Xbox, Standard / Klassisch
+- **Steuerung:** Controller-Grafik mit Beschriftung jeder Taste für alle Modi (zu Fuß, Zielen, Nahkampf, Fahrzeug, Flugzeug, Fahrrad, Schwimmen, Fallschirm, Handy), PS5, Standard / Klassisch
 - **Eigene Screenshots** an jeden Eintrag hängen (bleiben nur auf dem Handy)
 - **Suche** über alles (inkl. deiner Notizen) und Filter „Nur offene“
 - **Online-Update:** Die App holt sich neue Inhalte aus `data/gta6.json` in diesem Repo (automatisch einmal am Tag oder per Knopf). Dein Fortschritt bleibt dabei erhalten.
