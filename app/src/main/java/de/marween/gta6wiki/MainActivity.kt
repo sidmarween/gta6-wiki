@@ -66,6 +66,7 @@ class MainActivity : Activity() {
 
     companion object {
         private const val REQ_SHOT = 41
+        const val PAD_IMG = "controller_bild"
         const val MAP_URL = "https://www.gtabase.com/gta-6/map/"
         /** In diesen Bereichen gibt es den Knopf „Bilder im Netz ansehen“ */
         private val IMAGE_CATS = setOf("figuren", "regionen", "fundorte", "sammeln", "aktiv", "ultimate")
@@ -758,12 +759,25 @@ class MainActivity : Activity() {
         }.apply {
             this.xbox = xbox
             this.actions = acts
+            this.image = Shots.list(this@MainActivity, PAD_IMG).lastOrNull()?.let { Shots.thumb(it, 1200) }
             setPadding(dp(4), dp(8), dp(4), dp(8))
             background = rounded(C.BG)
         }
         val padCard = card().apply { setPadding(dp(4), dp(10), dp(4), dp(10)) }
         padCard.addView(pad)
         content.addV(padCard, 0, 8, 6)
+
+        val hasImg = Shots.count(this, PAD_IMG) > 0
+        if (!xbox) {
+            content.addV(button(if (hasImg) "🖼  Andere Controller-Grafik wählen" else "🖼  Eigene Controller-Grafik aus der Galerie") {
+                pickShot(PAD_IMG)
+            })
+            if (hasImg) content.addV(button("✖  Eigene Grafik entfernen (Zeichnung der App nutzen)") {
+                Shots.deleteAll(this, PAD_IMG); refresh()
+            })
+        } else if (hasImg) {
+            content.addV(tv("Deine Controller-Grafik wird im PS5-Modus angezeigt.", 12f, C.DIM), 0, 6)
+        }
 
         val detailCard = card()
         detailCard.addView(detail)
@@ -860,6 +874,10 @@ class MainActivity : Activity() {
             for (k in 0 until clip.itemCount) uris.add(clip.getItemAt(k).uri)
         } else {
             result.data?.let { uris.add(it) }
+        }
+        if (id == PAD_IMG) {
+            Shots.deleteAll(this, PAD_IMG)
+            while (uris.size > 1) uris.removeAt(uris.size - 1)
         }
         Toast.makeText(this, "Speichere ${uris.size} Bild(er) …", Toast.LENGTH_SHORT).show()
         Thread {

@@ -27,6 +27,24 @@ class ControllerView(ctx: Context, private val onSelect: (Key) -> Unit) : View(c
     var selected: Key? = null
         set(v) { field = v; invalidate() }
 
+    /** Eigenes Controller-Bild (PS5-Zeichnung des Nutzers), nur im PS5-Modus genutzt */
+    var image: android.graphics.Bitmap? = null
+        set(v) { field = v; requestLayout(); invalidate() }
+
+    private val useImage get() = image != null && !xbox
+
+    /** Tastenpositionen auf der Nutzer-Grafik (Anteil von Breite/Höhe, Bild 735 x 517) */
+    private val imgPos = mapOf(
+        Key.L2 to (0.205f to 0.065f), Key.L1 to (0.250f to 0.105f),
+        Key.R2 to (0.795f to 0.065f), Key.R1 to (0.750f to 0.105f),
+        Key.UP to (0.225f to 0.230f), Key.DOWN to (0.225f to 0.385f),
+        Key.LEFT to (0.172f to 0.307f), Key.RIGHT to (0.278f to 0.307f),
+        Key.TRI to (0.768f to 0.210f), Key.CRO to (0.768f to 0.400f),
+        Key.SQ to (0.705f to 0.305f), Key.CIR to (0.830f to 0.305f),
+        Key.LS to (0.357f to 0.485f), Key.RS to (0.633f to 0.485f),
+        Key.TOUCH to (0.500f to 0.210f), Key.MENU to (0.700f to 0.175f)
+    )
+
     private val dens = ctx.resources.displayMetrics.density
     private val sp = ctx.resources.displayMetrics.scaledDensity
     private fun d(v: Float) = v * dens
@@ -107,9 +125,10 @@ class ControllerView(ctx: Context, private val onSelect: (Key) -> Unit) : View(c
         val colHeight = maxOf(colH(leftL), colH(rightL))
 
         // Controller in der Mitte, vertikal mittig zur Spalte
-        val bx0 = w * 0.29f
-        val bw = w * 0.42f
-        val bh = bw * 0.66f
+        val img = image
+        val bx0 = if (useImage) w * 0.27f else w * 0.29f
+        val bw = if (useImage) w * 0.46f else w * 0.42f
+        val bh = if (useImage && img != null) bw * img.height / img.width else bw * 0.66f
         val by0 = (colHeight * 0.42f - bh * 0.25f).coerceAtLeast(d(40f))
         body = RectF(bx0, by0, bx0 + bw, by0 + bh)
 
@@ -134,6 +153,9 @@ class ControllerView(ctx: Context, private val onSelect: (Key) -> Unit) : View(c
         btnPos[Key.RS] = at(0.65f, 0.70f)
         btnPos[Key.TOUCH] = at(0.40f, 0.20f)
         btnPos[Key.MENU] = at(0.60f, 0.20f)
+        if (useImage) {
+            for ((k, uv) in imgPos) btnPos[k] = Pair(bx0 + uv.first * bw, by0 + uv.second * bh)
+        }
 
         // Spalten anordnen
         fun place(keys: List<Key>, ls: List<Pair<StaticLayout, StaticLayout>>, x: Float, left: Boolean) {
@@ -165,7 +187,15 @@ class ControllerView(ctx: Context, private val onSelect: (Key) -> Unit) : View(c
 
     override fun onDraw(c: Canvas) {
         if (labels.isEmpty()) build(width)
-        drawBody(c)
+        val img = image
+        if (useImage && img != null) {
+            p.style = Paint.Style.FILL
+            p.color = Color.WHITE
+            c.drawRoundRect(body, d(10f), d(10f), p)
+            c.drawBitmap(img, null, body, Paint(Paint.FILTER_BITMAP_FLAG))
+        } else {
+            drawBody(c)
+        }
 
         // Linien
         p.style = Paint.Style.STROKE
@@ -192,7 +222,22 @@ class ControllerView(ctx: Context, private val onSelect: (Key) -> Unit) : View(c
             p.style = Paint.Style.STROKE
         }
 
-        drawButtons(c)
+        if (useImage) {
+            // Markierung direkt auf der Zeichnung
+            selected?.let { k ->
+                btnPos[k]?.let { (x, y) ->
+                    p.style = Paint.Style.FILL
+                    p.color = Color.argb(90, 255, 63, 164)
+                    c.drawCircle(x, y, body.width() * 0.055f, p)
+                    p.style = Paint.Style.STROKE
+                    p.strokeWidth = d(2.5f)
+                    p.color = pink
+                    c.drawCircle(x, y, body.width() * 0.055f, p)
+                }
+            }
+        } else {
+            drawButtons(c)
+        }
 
         // Beschriftungen
         for (l in labels) {
