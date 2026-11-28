@@ -137,6 +137,8 @@ class MainActivity : Activity() {
 
     private fun openMap() = push(Screen("map") { mapView() })
 
+    private fun openControls() = push(Screen("controls") { controlsView() })
+
     private fun openById(id: String) {
         allEntries().firstOrNull { it.id == id }?.let { openEntry(it) }
     }
@@ -328,6 +330,7 @@ class MainActivity : Activity() {
         val search = editText("🔍  Alles durchsuchen …", homeQuery)
         content.addV(search)
         content.addV(button("🗺  Übersichtskarte von Leonida", C.PINK_DARK) { openMap() }, 4, 4)
+        content.addV(button("🎮  Steuerung & Tastenbelegung", C.PINK_DARK) { openControls() }, 0, 4)
         val body = vbox()
         content.addV(body, 4, 0, 0)
 
@@ -679,6 +682,126 @@ class MainActivity : Activity() {
         content.addV(button("🌐  Interaktive Karte mit allen Fundorten (GTABase)") { openUrl(MAP_URL) })
         content.addV(button("🖼  Bilder der Spielkarte im Netz ansehen") { openImageSearch("GTA 6 Leonida map") })
         shotsSection(content, "karte", "📷  Meine Karten-Screenshots")
+    }
+
+    // ------------------------------------------------------------------
+    // Steuerung
+    // ------------------------------------------------------------------
+
+    /** Kleiner Umschalter mit mehreren Optionen */
+    private fun segmented(options: List<String>, sel: Int, onPick: (Int) -> Unit): View {
+        val row = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            background = rounded(C.CARD, 12)
+            setPadding(dp(3), dp(3), dp(3), dp(3))
+        }
+        options.forEachIndexed { i, label ->
+            val b = tv(label, 14f, if (i == sel) Color.WHITE else C.DIM, i == sel).apply {
+                gravity = Gravity.CENTER
+                setPadding(dp(6), dp(9), dp(6), dp(9))
+                background = if (i == sel) clickableBg(C.PINK_DARK, 10) else clickableBg(C.CARD, 10)
+                setOnClickListener { onPick(i) }
+            }
+            row.addView(b, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        }
+        return row
+    }
+
+    private fun controlsView(): View = page(
+        header("🎮  Steuerung", "Tastenbelegung je Modus – Taste antippen zum Hervorheben", true)
+    ) { content ->
+        val xbox = store.padXbox
+        val classic = store.padClassic
+        val mode = Controls.modes.firstOrNull { it.id == store.padMode } ?: Controls.modes[0]
+
+        content.addV(segmented(listOf("PlayStation 5", "Xbox Series"), if (xbox) 1 else 0) {
+            store.padXbox = it == 1; refresh()
+        })
+        content.addV(segmented(listOf("Standard", "Klassisch"), if (classic) 1 else 0) {
+            store.padClassic = it == 1; refresh()
+        })
+
+        // Modus-Auswahl als waagerechte Leiste
+        val modeRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        for (m in Controls.modes) {
+            val on = m.id == mode.id
+            val chip = tv("${m.icon}  ${m.title}", 14f, if (on) Color.WHITE else C.TEXT, on).apply {
+                setPadding(dp(14), dp(9), dp(14), dp(9))
+                background = clickableBg(if (on) C.PINK else C.CARD2, 20)
+                setOnClickListener { store.padMode = m.id; refresh() }
+            }
+            modeRow.addView(chip, LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT
+            ).apply { rightMargin = dp(8) })
+        }
+        val hs = HorizontalScrollView(this).apply {
+            isHorizontalScrollBarEnabled = false
+            setPadding(dp(12), 0, dp(12), 0)
+            clipToPadding = false
+            addView(modeRow)
+        }
+        content.addView(hs, LinearLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT
+        ).apply { bottomMargin = dp(10) })
+
+        content.addV(tv("${mode.icon}  ${mode.title}" + if (classic) " · Klassisch" else "", 18f, C.PINK, true), 0, 6)
+
+        val acts = Controls.actions(mode, classic)
+        val detail = tv("Tippe auf eine Taste oder Beschriftung.", 14.5f, C.DIM)
+        val rows = HashMap<Key, View>()
+
+        val pad = ControllerView(this) { k ->
+            val a = acts[k]
+            detail.text = Controls.keyName(k, xbox) + ":  " + (if (a.isNullOrBlank()) "in diesem Modus nicht belegt" else a.replace("\n", " · "))
+            detail.setTextColor(C.TEXT)
+            for ((rk, v) in rows) v.background = rounded(if (rk == k) C.PINK_DARK else C.CARD, 10)
+        }.apply {
+            this.xbox = xbox
+            this.actions = acts
+            setPadding(dp(4), dp(8), dp(4), dp(8))
+            background = rounded(C.BG)
+        }
+        val padCard = card().apply { setPadding(dp(4), dp(10), dp(4), dp(10)) }
+        padCard.addView(pad)
+        content.addV(padCard, 0, 8, 6)
+
+        val detailCard = card()
+        detailCard.addView(detail)
+        content.addV(detailCard)
+
+        if (mode.note.isNotBlank()) {
+            val n = card().apply { background = rounded(C.CARD2) }
+            n.addView(tv("💡  " + mode.note, 14f))
+            content.addV(n)
+        }
+
+        // Liste aller Belegungen
+        content.addV(tv("Alle Tasten in diesem Modus", 14f, C.PINK, true), 8, 6)
+        for (k in Key.values()) {
+            val a = acts[k] ?: continue
+            if (a.isBlank()) continue
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                setPadding(dp(12), dp(9), dp(12), dp(9))
+                background = rounded(C.CARD, 10)
+                setOnClickListener {
+                    pad.selected = k
+                    detail.text = Controls.keyName(k, xbox) + ":  " + a.replace("\n", " · ")
+                    detail.setTextColor(C.TEXT)
+                    for ((rk, v) in rows) v.background = rounded(if (rk == k) C.PINK_DARK else C.CARD, 10)
+                }
+            }
+            row.addView(tv(Controls.keyName(k, xbox), 13.5f, C.ORANGE, true), LinearLayout.LayoutParams(dp(130), ViewGroup.LayoutParams.WRAP_CONTENT))
+            row.addView(tv(a.replace("\n", "\n"), 14f), LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+            rows[k] = row
+            content.addV(row, 0, 4)
+        }
+
+        content.addV(tv(
+            "Belegung laut Guides zum Release (Standard- und Klassisch-Schema). Im Spiel gibt es zusätzlich ein Linkshänder-Schema. " +
+                "Unter Einstellungen › Steuerung kannst du alles selbst ändern – dann gilt deine eigene Belegung.\n" +
+                "Die Controller-Zeichnung ist eine eigene, vereinfachte Darstellung.",
+            12f, C.DIM), 10, 0)
     }
 
     // ------------------------------------------------------------------

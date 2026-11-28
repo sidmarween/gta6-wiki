@@ -24,6 +24,18 @@ class Store(ctx: Context) {
         get() = p.getBoolean("showSpoilers", false)
         set(v) = p.edit().putBoolean("showSpoilers", v).apply()
 
+    var padXbox: Boolean
+        get() = p.getBoolean("padXbox", false)
+        set(v) = p.edit().putBoolean("padXbox", v).apply()
+
+    var padClassic: Boolean
+        get() = p.getBoolean("padClassic", false)
+        set(v) = p.edit().putBoolean("padClassic", v).apply()
+
+    var padMode: String
+        get() = p.getString("padMode", "fuss") ?: "fuss"
+        set(v) = p.edit().putString("padMode", v).apply()
+
     var lastUpdateCheck: Long
         get() = p.getLong("lastUpdate", 0L)
         set(v) = p.edit().putLong("lastUpdate", v).apply()
