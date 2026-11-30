@@ -67,6 +67,7 @@ class MainActivity : Activity() {
     companion object {
         private const val REQ_SHOT = 41
         const val PAD_IMG = "controller_bild"
+        const val MAP_IMG = "karten_bild"
         const val MAP_URL = "https://www.gtabase.com/gta-6/map/"
         /** In diesen Bereichen gibt es den Knopf „Bilder im Netz ansehen“ */
         private val IMAGE_CATS = setOf("figuren", "regionen", "fundorte", "sammeln", "aktiv", "ultimate")
@@ -431,10 +432,7 @@ class MainActivity : Activity() {
 
         if (cat.id == "regionen") {
             content.addV(tv("Region antippen:", 13f, C.DIM), 0, 4)
-            content.addV(LeonidaMap(this) { openById(it) }.apply {
-                background = rounded(C.CARD)
-                clipToOutline = true
-            }, 0, 8)
+            content.addV(mapWidget(), 0, 8)
         }
         if (cat.id in MAP_CATS) {
             content.addV(button("🌐  Interaktive Karte mit allen Fundorten (GTABase)") { openUrl(MAP_URL) })
@@ -668,18 +666,38 @@ class MainActivity : Activity() {
     // Übersichtskarte
     // ------------------------------------------------------------------
 
+    /** Eigene Karte (falls gewählt), sonst die gezeichnete Übersicht */
+    private fun mapWidget(): View {
+        val f = Shots.list(this, MAP_IMG).lastOrNull()
+        val bmp = f?.let { Shots.thumb(it, 3200) }
+        val v: View = if (bmp != null) ZoomMapView(this, bmp) { openById(it) } else LeonidaMap(this) { openById(it) }
+        v.background = rounded(C.CARD)
+        v.clipToOutline = true
+        return v
+    }
+
+    private fun mapImageButtons(content: LinearLayout) {
+        val has = Shots.count(this, MAP_IMG) > 0
+        content.addV(button(if (has) "🗺  Andere Karte aus der Galerie wählen" else "🗺  Eigene Karte aus der Galerie verwenden") {
+            pickShot(MAP_IMG)
+        })
+        if (has) content.addV(button("✖  Eigene Karte entfernen (Zeichnung der App nutzen)") {
+            Shots.deleteAll(this, MAP_IMG); refresh()
+        })
+    }
+
     private fun mapView(): View = page(
         header("🗺  Leonida", "Schematische Übersicht – Region antippen für Details", true)
     ) { content ->
-        content.addV(LeonidaMap(this) { openById(it) }.apply {
-            background = rounded(C.CARD)
-            clipToOutline = true
-        })
+        val hasMap = Shots.count(this, MAP_IMG) > 0
+        content.addV(mapWidget())
         content.addV(
-            tv("Eigene, vereinfachte Zeichnung zur Orientierung – nicht maßstabsgetreu. " +
-                "Für genaue Positionen die interaktive Karte nutzen oder eigene Screenshots der Spielkarte speichern.",
+            tv(if (hasMap) "Zwei Finger = zoomen · ein Finger = verschieben · Doppeltippen = zurück · rosa Punkt antippen = Region öffnen"
+               else "Eigene, vereinfachte Zeichnung zur Orientierung – nicht maßstabsgetreu. " +
+                "Für genaue Positionen eine eigene Karte aus der Galerie laden oder die interaktive Karte nutzen.",
                 12.5f, C.DIM), 0, 10
         )
+        mapImageButtons(content)
         content.addV(button("🌐  Interaktive Karte mit allen Fundorten (GTABase)") { openUrl(MAP_URL) })
         content.addV(button("🖼  Bilder der Spielkarte im Netz ansehen") { openImageSearch("GTA 6 Leonida map") })
         shotsSection(content, "karte", "📷  Meine Karten-Screenshots")
@@ -870,15 +888,15 @@ class MainActivity : Activity() {
         } else {
             result.data?.let { uris.add(it) }
         }
-        if (id == PAD_IMG) {
-            Shots.deleteAll(this, PAD_IMG)
+        if (id == PAD_IMG || id == MAP_IMG) {
+            Shots.deleteAll(this, id)
             while (uris.size > 1) uris.removeAt(uris.size - 1)
         }
         Toast.makeText(this, "Speichere ${uris.size} Bild(er) …", Toast.LENGTH_SHORT).show()
         Thread {
             var ok = 0
             for (u in uris) {
-                try { if (Shots.import(applicationContext, id, u)) ok++ } catch (_: Exception) { }
+                try { if (Shots.import(applicationContext, id, u, if (id == MAP_IMG) 3200 else 1920)) ok++ } catch (_: Exception) { }
             }
             runOnUiThread {
                 if (isFinishing || isDestroyed) return@runOnUiThread

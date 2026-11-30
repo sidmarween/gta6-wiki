@@ -6,7 +6,7 @@ Eigenes Nachschlagewerk für Grand Theft Auto VI als Android-App.
 - **Spoiler-Schutz:** Story-Missionen und Story-Trophäen sind verdeckt, bis du sie erledigt hast – die nächste offene Mission ist immer sichtbar. Spoiler in Texten erst nach Antippen.
 - **Abhaken & Zähler:** Missionen abhaken, Sammelobjekte mit + / − zählen, Fortschritt in % pro Bereich
 - **Eigene Notizen** zu jedem Eintrag und **eigene Einträge** (lange drücken zum Löschen)
-- **Übersichtskarte** von Leonida (eigene Zeichnung, Region antippen), Link zur interaktiven Karte von GTABase
+- **Übersichtskarte** von Leonida (eigene Zeichnung oder eigene Karte aus der Galerie mit Zoom, Region antippen), Link zur interaktiven Karte von GTABase
 - **Bilder im Netz ansehen** bei Charakteren, Regionen und Fundorten (öffnet die Bildersuche)
 - **Steuerung:** Controller-Grafik mit Beschriftung jeder Taste für alle Modi (zu Fuß, Zielen, Nahkampf, Fahrzeug, Flugzeug, Fahrrad, Schwimmen, Fallschirm, Handy), PS5, Standard / Klassisch
 - **Eigene Screenshots** an jeden Eintrag hängen (bleiben nur auf dem Handy)

@@ -21,12 +21,12 @@ object Shots {
     fun count(ctx: Context, id: String): Int = list(ctx, id).size
 
     /** Bild aus der Galerie übernehmen (verkleinert auf max. 1920 px). */
-    fun import(ctx: Context, id: String, uri: Uri): Boolean {
+    fun import(ctx: Context, id: String, uri: Uri, maxPx: Int = 1920): Boolean {
         val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
         ctx.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, bounds) }
         if (bounds.outWidth <= 0) return false
         var sample = 1
-        while (maxOf(bounds.outWidth, bounds.outHeight) / (sample * 2) >= 1920) sample *= 2
+        while (maxOf(bounds.outWidth, bounds.outHeight) / (sample * 2) >= maxPx) sample *= 2
         val opts = BitmapFactory.Options().apply { inSampleSize = sample }
         val bmp = ctx.contentResolver.openInputStream(uri)?.use {
             BitmapFactory.decodeStream(it, null, opts)
